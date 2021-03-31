@@ -13,7 +13,7 @@ To get started with using RSK Enterprise, you will need to create your Location
 A location is a set or series of infrastructure service that are independently self-managed by the RSKEC platform. The RSKEC platform creates locations by administering its own facilities. 
 
 
-When creating locations, you get to manage different service. Different environments may be set up in Azure according to your requirement and they can be deployed in the different Azure regions in accordance with the (Regulatory compliance and residence of the data, Availability of services and Prices). 
+Creating locations on RSKEC, gives you the access to manage different service. Different environments may be set up in Azure according to your requirement and they can be deployed in the different Azure regions in accordance with the (Regulatory compliance and residence of the data, Availability of services and Prices). 
 
 
 Many services can be managed via locations. The following services cover:
