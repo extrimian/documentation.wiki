@@ -9,6 +9,6 @@
 * [Location](https://github.com/extrimian/documentation/wiki/Location)
 * [Workspace](https://github.com/extrimian/documentation/wiki/Workspace)
 * [Environment](https://github.com/extrimian/documentation/wiki/Environment)
-* [Network]()
+* [Network](https://github.com/extrimian/documentation/wiki/Network)
 
 ## Connections
