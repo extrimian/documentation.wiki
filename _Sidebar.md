@@ -1,1 +1,1 @@
-[Getting Started]()
+[Getting Started](https://github.com/extrimian/documentation/wiki/Getting-Started)
