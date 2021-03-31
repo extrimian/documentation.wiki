@@ -1,5 +1,61 @@
-## Quick Start
 
-To start making full use of the RSK Enterprise cloud you will need to download It from Azure Marketplace, log in with your email and password and activate your account by putting in your token which you get after downloading the RSK Enterprise Cloud.
+## Setting up your account
 
+To start making full use of the RSK Enterprise Cloud you will need to download It from Azure Marketplace, log in with your email and password and activate your account by putting in your token which you get after downloading the RSK Enterprise Cloud.
 By Setting up and activating your account, you will be able to create and connect to services later.
+
+##  Downloading RSK Enterprise Cloud
+
+The first step to making use of the RSK Enterprise Cloud is to download it from [Azure Marketplace](https://portal.azure.com/#home).
+
+Sign in to your Microsoft Azure account with the different sign-in options available or create an account if you don’t have one.
+
+![](https://github.com/extrimian/documentation/blob/main/images/signin.png)
+
+Once you are signed in, on Azure Services click on **Marketplace**.
+
+![](https://github.com/extrimian/documentation/blob/main/images/azure.png)
+
+Once you are on the Marketplace, search for RSK Enterprise Cloud. 
+
+On the RSK Enterprise Cloud, select a plan you want and click on **Set up and Subscribe**.
+
+![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image.png)
+
+Under the Basics tab, you should see your **Plan details**. You can now fill the fields by selecting the type of Subscription you want.
+
+In your **Resource Group**, you can select an existing resource group according to your needs or create one.
+
+Your **Resource Group Location** changes based on the Resource Group you select.
+
+Input your name and click on **Review and Subscribe**.
+
+![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image3.png)
+
+Review the terms of use and the information you provided, then click on the checkbox and proceed to **Subscribe**.
+
+![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image5.png)
+
+It takes some seconds to complete your purchase.
+
+At this point, you have completed your purchase of the RSK Enterprise Cloud subscription on the Azure Marketplace. Once your subscription is complete you can now configure your account by clicking on the **Configure account now**.
+
+You will get redirected to the RSK Enterprise Cloud landing page where you sign in with your Microsoft account
+
+After the sign-in is complete, you will be given a form to fill to finish the linking process of your RSK Enterprise Cloud with your Azure subscription.
+
+On the form complete the following fields: **Name, company, Email, Phone Number, Country, Region, Additional Info.**
+
+Once the fields are properly filled click on **Submit**.
+
+![](https://github.com/extrimian/documentation/blob/main/images/m8.png)
+
+Once you submit, you will get a link to download the platform installer and the activation code.
+![](https://github.com/extrimian/documentation/blob/main/images/m9.png)
+
+Download and execute the install package in the target Virtual Machine on your Azure Tenant. Follow the readme install instructions to install rskec-installer-tar.gz.
+
+* Unzip the package: tar zxvf rskec.tar.gz
+* Go to the installer directory: cd rskec-installer
+* Open the README.md file.
+Access the newly installed RSK Enterprise Cloud instance using the public IP of the Linux virtual machine.
