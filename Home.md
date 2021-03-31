@@ -5,8 +5,8 @@
 1. [What is RSK?](#what-is-rsk)
 1. [What is RSK Enterprise Cloud?](#what-is-rsk-enterprise-cloud)
 1. [Design and Architecture of RSKEC](#design-and-architecture-of-rskec)
-1. [RSKEC services](#rskec-services)
-1. [Why customers choose RSK Enterprise Cloud](#why-customers-choose-rsk-enterprise-cloud)
+1. [Features of RSKEC services](#rskec-services)
+1. [Reasons to choose RSK Enterprise Cloud](#reasons-to-choose-rsk-enterprise-cloud)
 
 
 ## What is RSK 
@@ -20,7 +20,7 @@ RSK Enterprise Cloud is the Baas service for the development and execution of fu
 
 You can communicate with the shared RSK, Lacchain and Ethereum nodes (and beyond) using RSK Enterprise and immediately transmit transactions or build in minutes your very own HyperLedger Besu Networks.
 
-## RSKEC Services
+## Features of RSKEC Services
 With RSK Enterprise Cloud no Blockchain expertise is needed to get started,  you can deploy your Blockchain environments in minutes hosted in Azure connect easily Integrate your Enterprise IT with decentralized networks. The major features of RSK Enterprise Cloud: 
 
 ### Simplify Infrastructure Deployment:
@@ -55,13 +55,14 @@ With RSK Enterprise Cloud no Blockchain expertise is needed to get started,  you
 
 ## Reasons why you should use RSK Enterprise Cloud
 
-RSK Enterprise cloud reduces development time and cost with pre-built integrations to the cloud services needed for application development like Azure Active Directory for easier sign in and collaboration, or Securely store private keys with Azure Key Vault.
- Aside these, there are more reasons why RSK Enterprise is a go-to solution for IT Managers, Development teams and Business teams
+With pre-built cloud integrations required for app creation, the RSK Enterprise Cloud reduces development time and expense such as Azure Active Directory for faster login and coordination or Azure Key Vault securely storing private keys.
 
-It provides better and faster time to market by providing 30+ % cost savings
-It provides high quality Blockchain applications without specialized resources required
-It provides you with update of the rapid evolution of the Blockchain world
-Simplified Blockchain infrastructure deployment and Dapps development reduces by half your time to market and costs
-Expands market coverage by taking advantage of the knowledge from RSK and its ecosystem 
-Adds value with less effort
-Focus on your business as the blockchain nodes and update are maintained for you 
+Besides these, RSK Enterprise is an ideal choice for IT managers, development teams and business teams.
+
+* It provides better and faster time to market by providing 30+ % cost savings
+* It provides high quality Blockchain applications without specialized resources required
+* It provides you with update of the rapid evolution of the Blockchain world
+* Simplified Blockchain infrastructure deployment and Dapps development reduces by half your time to market and costs
+* Expands market coverage by taking advantage of the knowledge from RSK and its ecosystem 
+* Adds value with less effort
+* Focus on your business as the blockchain nodes and update are maintained for you 
