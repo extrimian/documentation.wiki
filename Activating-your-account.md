@@ -1,6 +1,9 @@
 To start making full use of the RSK Enterprise Cloud you must activate it.
 
-In the _insert your token area_, paste the activation code that was given to you on the RSK Enterprise landing page with the download link, or in an email with the subject **RSK EC ACTIVATION**, and click submit.
+To activate:
+1. In the _insert your token area_, paste the activation code that was given to you on the RSK Enterprise landing page with the download link.
+1. Alternatively, check your email with the subject **RSK EC ACTIVATION** and insert the token given 
+1. Click submit.
 
 By activating your account, you will be able to create and connect to services later
 
