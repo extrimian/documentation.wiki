@@ -42,7 +42,7 @@ On the dashboard, you can view all the locations created. With the `+` sign you 
 
 ![](https://github.com/extrimian/documentation/blob/main/images/detailsloc.png)
 
-Clicking on each location, shows the different information that each location has: **General Info, Virtual Machine Size, Development info and Workspaces**
+Clicking on each location shows the different information that each location has: **General Info, Virtual Machine Size, Development info and Workspaces**
 
 
 > **Note:** Your workspace info will be filled once your workspace is created.
