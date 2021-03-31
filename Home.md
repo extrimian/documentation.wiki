@@ -23,7 +23,7 @@ You can communicate with the shared RSK, Lacchain and Ethereum nodes (and beyond
 ## Features of RSKEC Services
 With RSK Enterprise Cloud, no Blockchain expertise is needed to get started,  you can deploy your Blockchain environments in minutes hosted in Azure connect easily Integrate your Enterprise IT with decentralized networks. The major features of RSK Enterprise Cloud: 
 
-### Simplify Infrastructure Deployment:
+### Simplify Infrastructure Deployment
  
 * With RSKEc you can deploy your Blockchain environments in minutes hosted in Azure.
 * Run everything, from POC to enterprise-grade blockchain applications.
