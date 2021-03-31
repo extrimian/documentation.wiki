@@ -1,3 +1,3 @@
 [Getting Started](https://github.com/extrimian/documentation/wiki/Getting-Started)
 
-[Activating your account]()
+[Activating your account](https://github.com/extrimian/documentation/wiki/Activating-your-account)
