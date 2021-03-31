@@ -53,7 +53,7 @@ With RSK Enterprise Cloud no Blockchain expertise is needed to get started,  you
 
 
 
-## Reasons why you should use RSK Enterprise Cloud
+## Reasons to choose RSK Enterprise Cloud
 
 With pre-built cloud integrations required for app creation, the RSK Enterprise Cloud reduces development time and expense such as Azure Active Directory for faster login and coordination or Azure Key Vault securely storing private keys.
 
