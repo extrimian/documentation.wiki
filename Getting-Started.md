@@ -33,7 +33,7 @@ By Setting up and activating your account, you will be able to create and connec
 
      ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image3.png)
 
-1. Review the terms of use and the information you provided, then click on the checkbox and proceed to **Subscribe**.It takes some seconds to complete your purchase
+1. Review the terms of use and the information you provided, then click on the checkbox and proceed to **Subscribe**. It takes some seconds to complete your purchase
 
      ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image5.png)
 
