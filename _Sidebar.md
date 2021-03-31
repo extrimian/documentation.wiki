@@ -11,4 +11,4 @@
 * [Environment](https://github.com/extrimian/documentation/wiki/Environment)
 * [Network]()
 
-## Operations
+## Connections
