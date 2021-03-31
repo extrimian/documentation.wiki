@@ -11,7 +11,7 @@ After creating your location the next step is to create **workspaces**.
 ## What is a Workspace?
 This is a conceptual grouping in which the tasks are saved and each field of work is restricted to security. It provides many environments with the versatility and flexibility in managing programs and services, as well as the scaling and operation of numerous project at the same simultaneously.
 
-It can also be seen as a logical grouping where you save your projects and provide limited safety to each work area. 
+It can also be seen as a large collection where you save your projects and provide limited safety to each work area. 
 
 ## Creating Workspaces
 
