@@ -9,33 +9,31 @@ By Setting up and activating your account, you will be able to create and connec
 
 ##  Downloading RSK Enterprise Cloud
 
-The first step to making use of the RSK Enterprise Cloud is to download it from [Azure Marketplace](https://portal.azure.com/#home).
+* The first step to making use of the RSK Enterprise Cloud is to download it from [Azure Marketplace](https://portal.azure.com/#home).
 
-Sign in to your Microsoft Azure account with the different sign-in options available or create an account if you don’t have one.
+* Sign in to your Microsoft Azure account with the different sign-in options available or create an account if you don’t have one.
 
 ![](https://github.com/extrimian/documentation/blob/main/images/signin.png)
 
-Once you are signed in, on Azure Services click on **Marketplace**.
+* Once you are signed in, on Azure Services click on **Marketplace** and search for RSK Enterprise Cloud.
 
 ![](https://github.com/extrimian/documentation/blob/main/images/azure.png)
 
-Once you are on the Marketplace, search for RSK Enterprise Cloud. 
-
-On the RSK Enterprise Cloud, select a plan you want and click on **Set up and Subscribe**.
+* On the RSK Enterprise Cloud, select a plan you want and click on **Set up and Subscribe**.
 
 ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image.png)
 
-Under the Basics tab, you should see your **Plan details**. You can now fill the fields by selecting the type of Subscription you want.
+* Under the Basics tab, you should see your **Plan details**. Fill in the fields by selecting the type of Subscription you want.
 
-In your **Resource Group**, you can select an existing resource group according to your needs or create one.
+* In your **Resource Group**, select an existing resource group according to your needs or create one.
 
-Your **Resource Group Location** changes based on the Resource Group you select.
+* Your **Resource Group Location** changes based on the Resource Group you select.
 
-Input your name and click on **Review and Subscribe**.
+* Input your name and click on **Review and Subscribe**.
 
 ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image3.png)
 
-Review the terms of use and the information you provided, then click on the checkbox and proceed to **Subscribe**.
+* Review the terms of use and the information you provided, then click on the checkbox and proceed to **Subscribe**.
 
 ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image5.png)
 
