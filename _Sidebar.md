@@ -15,6 +15,13 @@
 * [Connection to BaaS]()
 * [Connection to network/nodes]()
 
+## Blockchain Essentials
+* [Why Blockchain]() 
+* [Blockchain use cases]()
+* [Blockchain layer]()
+* [Public and private nodes]()
+
+
 ## Knowledge Base
 * [Troubleshooting]()
 * [Faqs]()
