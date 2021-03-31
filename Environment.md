@@ -11,7 +11,7 @@ The next step after creating your location and workspace is to create your **env
 
 An environment organizes components to establish their various stages of creation status (developing(DA) / testing(QA) / deploying(PROD)). Pre-production testing permits for many separate network environments testing to be done before moving to the actual operational state. 
 
-In other words, creating environments in RSKEC platform you to build and evaluate networks in diverse settings before placing them in a productive state.
+In other words, creating environments allows you to build and evaluate networks in diverse settings before placing them in a productive state.
 
 ## Creating Environments
 
