@@ -1,4 +1,4 @@
-## Home(https://github.com/extrimian/documentation/wiki)
+## [Home](https://github.com/extrimian/documentation/wiki)
 
 ## Getting Started 
 * [Downloading RSKEC](https://github.com/extrimian/documentation/wiki/Getting-Started)
