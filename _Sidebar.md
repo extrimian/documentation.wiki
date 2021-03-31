@@ -1,1 +1,1 @@
-[Setting up your account]()
+[Getting Started]()
