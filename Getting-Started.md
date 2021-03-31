@@ -1,5 +1,7 @@
 
-## Setting up your account
+1. [Downloading RSK Enterprise Cloud](#downloading-rsk-enterprise-cloud)
+1. [Setting up your account](#setting-up-your-account)
+
 
 To start making full use of the RSK Enterprise Cloud you will need to download It from Azure Marketplace, log in with your email and password and activate your account by putting in your token which you get after downloading the RSK Enterprise Cloud.
 
@@ -39,6 +41,7 @@ Review the terms of use and the information you provided, then click on the chec
 
 It takes some seconds to complete your purchase.
 
+## Setting up your account
 At this point, you have completed your purchase of the RSK Enterprise Cloud subscription on the Azure Marketplace. Once your subscription is complete you can now configure your account by clicking on the **Configure account now**.
 
 You will get redirected to the RSK Enterprise Cloud landing page where you sign in with your Microsoft account
