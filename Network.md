@@ -6,7 +6,7 @@ Your location, workspace and environment ready, the next step is to create your 
 
 ![](https://github.com/extrimian/documentation/blob/main/images/Sidebar-networks..png)
 ## What is a network?
-A network uses blockchain networks to deploy nodes. These nodes may be part of an individual or private, shared or public or a consortium network. You can access endpoints with JWT or API KEY. Private, private or public networks can be formed if appropriate and according to need. These nodes could be a Tesnet with:
+A network uses blockchain networks to deploy nodes. These nodes may be part of an individual or private, shared or public or a consortium network, which means private, private or public networks can be formed if appropriate and according to need.  You can access endpoints with JWT or API KEY. These nodes could be a Tesnet with:
 
 * Bootnode
 * RPC node
@@ -15,7 +15,7 @@ A network uses blockchain networks to deploy nodes. These nodes may be part of a
 * Prometheus
 * Grafana
 
-Depending on the type of technology chosen, the type of consensus can be configured are:
+Depending on the type of technology chosen, the type of consensus that can be configured are:
 * Ethash (Proof of work)
 * Clique (Proof of authority) 
 * IBFT 2.0 (Proof of authority). 
