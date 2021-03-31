@@ -9,35 +9,35 @@ By Setting up and activating your account, you will be able to create and connec
 
 ##  Downloading RSK Enterprise Cloud
 
-* The first step to making use of the RSK Enterprise Cloud is to download it from [Azure Marketplace](https://portal.azure.com/#home).
+1.  The first step to making use of the RSK Enterprise Cloud is to download it from [Azure Marketplace](https://portal.azure.com/#home).
 
-* Sign in to your Microsoft Azure account with the different sign-in options available or create an account if you don’t have one.
+1.  Sign in to your Microsoft Azure account with the different sign-in options available or create an account if you don’t have one.
 
-![](https://github.com/extrimian/documentation/blob/main/images/signin.png)
+       ![](https://github.com/extrimian/documentation/blob/main/images/signin.png)
 
-* Once you are signed in, on Azure Services click on **Marketplace** and search for RSK Enterprise Cloud.
+1.  Once you are signed in, on Azure Services click on **Marketplace** and search for RSK Enterprise Cloud.
 
-![](https://github.com/extrimian/documentation/blob/main/images/azure.png)
+       ![](https://github.com/extrimian/documentation/blob/main/images/azure.png)
 
-* On the RSK Enterprise Cloud, select a plan you want and click on **Set up and Subscribe**.
+1.  On the RSK Enterprise Cloud, select a plan you want and click on **Set up and Subscribe**.
 
-![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image.png)
+         ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image.png)
 
-* Under the Basics tab, you should see your **Plan details**. Fill in the fields by selecting the type of Subscription you want.
+1.  Under the Basics tab, you should see your **Plan details**. Fill in the fields by selecting the type of Subscription you want.
 
-* In your **Resource Group**, select an existing resource group according to your needs or create one.
+1. In your **Resource Group**, select an existing resource group according to your needs or create one.
 
-* Your **Resource Group Location** changes based on the Resource Group you select.
+1.  Your **Resource Group Location** changes based on the Resource Group you select.
 
-* Input your name and click on **Review and Subscribe**.
+1.  Input your name and click on **Review and Subscribe**.
 
-![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image3.png)
+     ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image3.png)
 
-* Review the terms of use and the information you provided, then click on the checkbox and proceed to **Subscribe**.
+1. Review the terms of use and the information you provided, then click on the checkbox and proceed to **Subscribe**.
 
-![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image5.png)
+     ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image5.png)
 
-It takes some seconds to complete your purchase.
+1. It takes some seconds to complete your purchase.
 
 ## Setting up your account
 At this point, you have completed your purchase of the RSK Enterprise Cloud subscription on the Azure Marketplace. Once your subscription is complete you can now configure your account by clicking on the **Configure account now**.
