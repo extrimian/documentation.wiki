@@ -20,6 +20,7 @@
 * [Why Blockchain]() 
 * [Blockchain use cases]()
 * [Blockchain layer]()
+* [What are decentralized applications]()
 * [Public and private nodes]()
 
 
