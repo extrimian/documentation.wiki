@@ -21,7 +21,7 @@ RSK Enterprise Cloud is the Baas service for the development and execution of fu
 You can communicate with the shared RSK, Lacchain and Ethereum nodes (and beyond) using RSK Enterprise and immediately transmit transactions or build in minutes your very own HyperLedger Besu Networks.
 
 ## Features of RSKEC Services
-With RSK Enterprise Cloud no Blockchain expertise is needed to get started,  you can deploy your Blockchain environments in minutes hosted in Azure connect easily Integrate your Enterprise IT with decentralized networks. The major features of RSK Enterprise Cloud: 
+With RSK Enterprise Cloud, no Blockchain expertise is needed to get started,  you can deploy your Blockchain environments in minutes hosted in Azure connect easily Integrate your Enterprise IT with decentralized networks. The major features of RSK Enterprise Cloud: 
 
 ### Simplify Infrastructure Deployment:
  
