@@ -7,3 +7,4 @@
 
 ## Using RSKEC
 * [Location](https://github.com/extrimian/documentation/wiki/Location)
+* [Workspace](https://github.com/extrimian/documentation/wiki/Workspace)
