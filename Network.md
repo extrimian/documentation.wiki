@@ -4,7 +4,7 @@
 
 Your location, workspace and environment ready, the next step is to create your network.
 
-![](https://github.com/extrimian/documentation/blob/main/images/Screenshot%202021-03-31%20at%2019.47.16.png)
+![](https://github.com/extrimian/documentation/blob/main/images/sidebar-network.png)
 
 ## What is a network?
 A network uses blockchain networks to deploy nodes. These nodes may be part of an individual or private, shared or public or a consortium network. You can access endpoints with JWT or API KEY. Private, private or public networks can be formed if appropriate and according to need. These nodes could be a Tesnet with:
