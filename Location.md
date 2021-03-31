@@ -1,5 +1,6 @@
 1. [What is a Location](#what-is-a-location)
-1. [Viewing your information on the dashboard](#)
+1. [Creating Location](#creating-location)
+1. [Viewing your information on the dashboard](#viewing-your-information-on-the-dashboard)
 
 
 
@@ -12,7 +13,7 @@ To get started with using RSK Enterprise, you will need to create your Location
 A location is a set or series of infrastructure service that are independently self-managed by the RSKEC platform. The RSKEC platform creates locations by administering its own facilities. 
 
 
-When creating locations, you get to manage the different service, different environments may be set up in Azure according to the requirement that and they can be deployed in the different Azure regions in accordance with the (Regulatory compliance and residence of the data, Availability of services and Prices). 
+When creating locations, you get to manage different service. Different environments may be set up in Azure according to your requirement and they can be deployed in the different Azure regions in accordance with the (Regulatory compliance and residence of the data, Availability of services and Prices). 
 
 
 Many services can be managed via locations. The following services cover:
@@ -24,8 +25,24 @@ Many services can be managed via locations. The following services cover:
 4. Alarm Warning and alert
 5. Storage store
 
+## Creating Location
+
+1. To create a new location, click on **Create** on the sidebar and fill in the required details.
+    ![](https://github.com/extrimian/documentation/blob/main/images/LocationCreate.png)
+
+1. Fill in the required fields accordingly by hovering over each tooltip to know what each field should contain. : _Name, Provider, Region, Subscription, Resource Group, VM Size, Amount, Tenant ID, Client ID, Secret, Client ID AKS, Client AKS Secret_
+
+1. **Tenant ID, Client ID, Secret, Client ID AKS, Client AKS Secret** are all Microsoft Azure data that comes with your subscription data
+
+1. Once the required information has been filled click on the **create** button. Your location is now created!
 
 
+## Viewing your information on the dashboard
+On the dashboard, you can view all the locations created. With the `+` sign you can easily create a location from the dashboard.
+
+![](https://github.com/extrimian/documentation/blob/main/images/detailsloc.png)
+
+Clicking on each location, shows the different information that each location has: **General Info, Virtual Machine Size, Development info and Workspaces**
 
 
-
+> **Note:** Your workspace info will be filled once your workspace is created.
