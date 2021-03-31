@@ -21,7 +21,7 @@ By Setting up and activating your account, you will be able to create and connec
 
 1.  On the RSK Enterprise Cloud, select a plan you want and click on **Set up and Subscribe**.
 
-         ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image.png)
+       ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image.png)
 
 1.  Under the Basics tab, you should see your **Plan details**. Fill in the fields by selecting the type of Subscription you want.
 
