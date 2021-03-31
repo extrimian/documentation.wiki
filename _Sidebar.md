@@ -12,3 +12,9 @@
 * [Network](https://github.com/extrimian/documentation/wiki/Network)
 
 ## Connections
+* [Connection to BaaS]()
+* [Connection to network/nodes]()
+
+## Knowledge Base
+* [Troubleshooting]()
+* [Faqs]()
