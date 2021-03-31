@@ -5,5 +5,5 @@
 * [Activating your account](https://github.com/extrimian/documentation/wiki/Activating-your-account)
 
 
-##Using RSKEC
+## Using RSKEC
 * [Location]()
