@@ -5,7 +5,7 @@
 1. [What is RSK?](#what-is-rsk)
 1. [What is RSK Enterprise Cloud?](#what-is-rsk-enterprise-cloud)
 1. [Design and Architecture of RSKEC](#design-and-architecture-of-rskec)
-1. [Features of RSKEC services](#rskec-services)
+1. [Features of RSKEC services](#features-of-rskec-services)
 1. [Reasons to choose RSK Enterprise Cloud](#reasons-to-choose-rsk-enterprise-cloud)
 
 
