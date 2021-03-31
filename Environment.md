@@ -1,0 +1,1 @@
+The next step after creating your location and workspace is to create your **environment**.
