@@ -33,11 +33,11 @@ By Setting up and activating your account, you will be able to create and connec
 
      ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image3.png)
 
-1. Review the terms of use and the information you provided, then click on the checkbox and proceed to **Subscribe**.
+1. Review the terms of use and the information you provided, then click on the checkbox and proceed to **Subscribe**.It takes some seconds to complete your purchase
 
      ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image5.png)
 
-1. It takes some seconds to complete your purchase.
+
 
 ## Setting up your account
 At this point, you have completed your purchase of the RSK Enterprise Cloud subscription on the Azure Marketplace. Once your subscription is complete you can now configure your account by clicking on the **Configure account now**.
