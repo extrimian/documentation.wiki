@@ -38,7 +38,11 @@ Many services can be managed via locations. The following services cover:
 
 
 ## Viewing your information on the dashboard
-On the dashboard, you can view all the locations created. With the `+` sign you can easily create a location from the dashboard.
+On the dashboard, you can view all the locations created. 
+
+With the `+` sign you can easily create a location from the dashboard.
+
+![](https://github.com/extrimian/documentation/blob/main/images/LocationDashboard.png)
 
 Clicking on each location shows the different information that each location has: **General Info, Virtual Machine Size, Development info and Workspaces**
 
