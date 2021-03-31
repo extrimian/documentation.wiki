@@ -6,4 +6,4 @@
 
 
 ## Using RSKEC
-* [Location]()
+* [Location](https://github.com/extrimian/documentation/wiki/Location)
