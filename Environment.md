@@ -1,5 +1,7 @@
 1. [What is an environment?](#what-is-an-environment)
+
 1. [Creating Environments](#creating-enviroments)
+
 1. [Viewing your information on the dashboard](#)
 
 
@@ -9,15 +11,25 @@ The next step after creating your location and workspace is to create your **env
 
 ## What is an environment?
 
-An environment organizes components to establish their various stages of creation status (developing(DA) / testing(QA) / deploying(PROD)). Pre-production testing permits for many separate network environments testing to be done before moving to the actual operational state. 
+An environment organizes components to establish their various stages of creation:
+* Developing(DA)
+
+* Testing(QA)
+
+* Deploying(PROD). 
+
+Pre-production testing permits for many separate network environments testing to be done before moving to the actual operational state. 
 
 In other words, creating environments allows you to build and evaluate networks in diverse settings before placing them in a productive state.
 
 ## Creating Environments
 
 1. In order, to create an environment you need to:  
+
 1. Click on create on the sidebar.
-1. Fill in the name(choose a name that is short and representative). 
+
+1. Fill in the name(choose a name that is short and representative).
+ 
 1. Next, select the location and workspace that you are creating the environment for.
 
 When you are done filling that click on the **create** button. Your environment would be created and you can now view it on your environment dashboard.
