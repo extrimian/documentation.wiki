@@ -15,7 +15,6 @@ To set up a connection to a network with the RSKEC platform you need to:
 1. First go through the process of creating a [Location](https://github.com/extrimian/documentation/wiki/Location), [Workspace](https://github.com/extrimian/documentation/wiki/Workspace), [Environment ](https://github.com/extrimian/documentation/wiki/Environment).
 1. Next, follow the steps [here](https://github.com/extrimian/documentation/wiki/Network) to create your network.
 1. Once your network is created we can view the details from your environment dashboard; by navigating to the environment you created the network for. 
-    ![](https://github.com/extrimian/documentation/blob/main/images/envcheck.png)
     ![](https://github.com/extrimian/documentation/blob/main/images/checkenv.png)
 1. Clicking on the network you can now view your network details.
      ![](https://github.com/extrimian/documentation/blob/main/images/endpoint.png)
@@ -27,11 +26,11 @@ Here is a workflow example on how to test your connection with a Metamask.
 
 1. Once you have Metamask downloaded, click on network and select **Custom RPC**
     ![](https://github.com/extrimian/documentation/blob/main/images/customrpc.png)
-1. Next, give the network a name.
-   ![](https://github.com/extrimian/documentation/blob/main/images/metamask.png)
+1.  FIll in the fields by first giving the network a name.
+     ![](https://github.com/extrimian/documentation/blob/main/images/rpcmetamask.png)
 1. For your RPC URL: copy the endpoint and the authentication and the value which are the URL parameters: `http://52.188.3.201/route/60662489b2e333002b314a58?apikey=shfbfjjkerklw2mnkwll`
 1. For the chain ID using Besu network is 2018. Currently, RSKEC supports only BESU network. 
-     > > **Note**: You can input any chain id number and the platform brings up the current id that matches the network.
+1. **Note**: You can input any chain id number and the platform brings up the current id that matches the network.
 1. Click on save.
 
 ## How to set connection through private key
