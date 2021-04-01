@@ -41,6 +41,7 @@ Here is a workflow example on how to test your connection with a Metamask.
 1. For your RPC URL: copy the endpoint and the authentication and the value which are the URL parameters: 
 
 `http://52.188.3.201/route/60662489b2e333002b314a58?apikey=shfbfjjkerklw2mnkwll`
+
 1. For the chain ID using Besu network is 2018. Currently, RSKEC supports only BESU network. 
 
 1. **Note**: You can input any chain id number and the platform brings up the current id that matches the network.
@@ -49,15 +50,25 @@ Here is a workflow example on how to test your connection with a Metamask.
 
 ## How to set connection through private key
 
-Some platforms have the option to import an account which you can do via a private key or a JSON file. Currently, RSKEC supports using a private key to import your account and set up a connection to a network.
+Some platforms have the option to import an account which you can do via a private key or a JSON file. 
+
+Currently, RSKEC supports using a private key to import your account and set up a connection to a network.
+
 Using Metamask for instance you can import your account by:
 1. Clicking on your account profile
+
    ![](https://github.com/extrimian/documentation/blob/main/images/importaccount.png)
+
 1. Select **import account** option
+
 1. Select private key
+
     ![](https://github.com/extrimian/documentation/blob/main/images/newkey.png)
+
 1. On your network details: on your Prefunded account 1 make the private key visible by clicking on the toggle button.
+
     ![](https://github.com/extrimian/documentation/blob/main/images/privatekey.png)
+
 1. Copy and paste your private key in Metamask then click on the import
 
 1. Your account will be imported immediately 
