@@ -6,7 +6,7 @@ To make use of RSKEC in its full functionality we would be creating a service th
 
 ## What are services?
 
-Services are nodes of public networks, and creating service is the same as creating an access point to such nodes. Once we've built services, we'll be able to send transactions and communicate with these public networks. For eg, Lacchain, RSK, and so on.
+Services are nodes of public networks, and creating service is the same as creating an access point to such nodes. Once we've built services, we'll be able to send transactions and communicate or interact with these public networks. For eg, Lacchain, RSK, and so on.
 
 RSKEC offers this option to enable users to add services and manage their Blockchain applications. 
 
@@ -15,7 +15,7 @@ In the workflow below we provide a step-to-step guide on how to create a service
 
 ## Creating service in RSKEC 
 
-To add a service in RSKEC first, you need to:
+To create a service in RSKEC first, you need to:
 
 1.  First activate your account, if not the functionality won’t work.
 1. Then set up your [location](https://github.com/extrimian/documentation/wiki/Location) and [Workspace](https://github.com/extrimian/documentation/wiki/Workspace). 
