@@ -12,7 +12,7 @@
 ## What is RSK 
 RSK is a blockchain application framework that supports smart contracts. The most stable network in the world empowers millions, due to its blockchain, which often encourages innovative and open apps to further the flow of power and value. 
 
-RSK has a huge influence on other cryptos such as Bitcoin and Ethereum as it possesses such fantastic attributes. Bitcoin's benefit of providing wider mainstream appeal, through combining into more enterprise structures, will help scale cryptocurrencies as well. 
+RSK has a huge influence on other cryptos such as Bitcoin and Ethereum as it possesses such fantastic attributes. It has the potential to scale up Bitcoin cryptocurrency along with other advantages. Moreover, a second-layer solution like RSK can also provide a viable solution to the issues faced by Ethereum as well.
 
 
 ## What is RSK Enterprise Cloud
