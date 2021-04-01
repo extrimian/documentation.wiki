@@ -1,7 +1,7 @@
 To make use of RSKEC in its full functionality we would be creating a service through the **Blockchain as a service(BaaS)** option. 
 RSKEC offers this option to enable users to add services and manage their Blockchain applications. 
 
-In the workflow below we provided an end-to-end example on how to create a service and connect a blockchain network with that service
+In the workflow below we provide a step-to-step guide on how to create a service and connect a blockchain network with that service
 
 
 ## Creating service in RSKEC 
