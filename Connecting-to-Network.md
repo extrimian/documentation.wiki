@@ -28,7 +28,7 @@ To set up a connection to a network with the RSKEC platform you need to:
 
      ![](https://github.com/extrimian/documentation/blob/main/images/endpoint.png)
 
-1. From your network details you can view the information you need to make a connection; endpoint, authentication and value.
+1. From your network details you can view the information you need to make a connection; **endpoint, authentication and value**.
 
 ## End to end example
 
