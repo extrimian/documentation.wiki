@@ -14,7 +14,7 @@
 
 ## Connections
 * [Connecting to BaaS](https://github.com/extrimian/documentation/wiki/Connecting-to-BaaS)
-* [Connecting to network/nodes](https://github.com/extrimian/documentation/wiki/Connecting-to-Network-nodes)
+* [Connecting to network/nodes](https://github.com/extrimian/documentation/wiki/Connecting-to-Network)
 
 ## Blockchain Essentials
 * [Why Blockchain]() 
