@@ -38,7 +38,7 @@ Here is a workflow example on how to test your connection with a Metamask.
 
     ![](https://github.com/extrimian/documentation/blob/main/images/customrpc.png)
 
-1.  FIll in the fields by first giving the network a name.
+1.  FIll in the fields, first giving the network a name.
 
      ![](https://github.com/extrimian/documentation/blob/main/images/rpcmetamask.png)
 
