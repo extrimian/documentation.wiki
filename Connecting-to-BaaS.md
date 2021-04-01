@@ -38,5 +38,5 @@ To create a service in RSKEC first, you need to:
 
     ![](https://github.com/extrimian/documentation/blob/main/images/info.png)
 
-With this information, you can send a transaction to a blockchain network.
+With this information, you can connect and send a transaction to a blockchain network.
 
