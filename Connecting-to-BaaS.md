@@ -1,8 +1,9 @@
-To make use of RSKEC in its full functionality we would be creating a service through the **Blockchain as a service(BaaS)** option.
 
 1. [What are services?](what-are-services)
 
 1. [Creating services in RSKEC](creating-services-in-rskec)
+
+To make use of RSKEC in its full functionality we would be creating a service through the **Blockchain as a service(BaaS)** option.
 
 
 ## What are services?
