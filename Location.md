@@ -5,7 +5,7 @@
 
 
 
-To get started with using RSK Enterprise, you will need to create your Location
+To get started with using RSK Enterprise, you will need to create your **Location**
 
 ![](https://github.com/extrimian/documentation/blob/main/images/Sidebar-Locations.png)
 
