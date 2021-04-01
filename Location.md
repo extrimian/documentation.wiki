@@ -10,8 +10,7 @@ To get started with using RSK Enterprise, you will need to create your **Locatio
 ![](https://github.com/extrimian/documentation/blob/main/images/Sidebar-Locations.png)
 
 ## What is a Location
-A location is a set or series of infrastructure service that are independently self-managed by the RSKEC platform. The RSKEC platform creates locations by administering its own facilities. 
-
+A location is a set or series of infrastructure service that are independently self-managed by the RSKEC platform. It can be interpreted as a collection or infrastructure run by the RSKEC platform.
 
 Creating locations on RSKEC gives you access to manage different service. Different environments may be set up in Azure according to your requirement and they can be deployed in the different Azure regions in accordance with the (Regulatory compliance and residence of the data, Availability of services and Prices). 
 
