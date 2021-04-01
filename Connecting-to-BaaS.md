@@ -1,7 +1,7 @@
 To make use of RSKEC in its full functionality we would be creating a service through the **Blockchain as a service(BaaS)** option. 
 RSKEC offers the BaaS option to enable a user to add services and manage their Blockchain application. 
 
-In the workflow below we provided an end-to-end example on how to create a service and connect [Metamask](https://metamask.io/) with that service
+In the workflow below we provided an end-to-end example on how to create a service and connect a blockchain network with that service
 
 
 ## Creating service in RSKEC 
@@ -16,4 +16,5 @@ To add a service in RSKEC first, you need to:
 
 Once your service is created it will be added below under BaaS.
 
-Clicking on the service added below shows you the endpoint, type of authentication you chose and value. With this information you can send a transaction to a blockchain network.
+Clicking on the service added below shows you the endpoint, type of authentication you chose and value. With this information, you can send a transaction to a blockchain network.
+
