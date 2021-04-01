@@ -41,7 +41,7 @@ Using Metamask for instance you can import your account by:
    ![](https://github.com/extrimian/documentation/blob/main/images/importaccount.png)
 1. Select **import account** option
 1. Select private key
-    ![](https://github.com/extrimian/documentation/blob/main/images/keyprivate.png)
+    ![](https://github.com/extrimian/documentation/blob/main/images/newkey.png)
 1. On your network details: on your Prefunded account 1 make the private key visible by clicking on the toggle button.
     ![](https://github.com/extrimian/documentation/blob/main/images/privatekey.png)
 1. Copy and paste your private key in Metamask then click on the import
