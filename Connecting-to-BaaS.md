@@ -6,7 +6,7 @@ To make use of RSKEC in its full functionality we would be creating a service th
 
 ## What are services?
 
-Services are nodes of public networks, and creating service is the same as creating an access point to such nodes. After creating services we can send transactions and interact with those public networks. For E.g Lacchain, RSK etc. 
+Services are nodes of public networks, and creating service is the same as creating an access point to such nodes. Once we've built services, we'll be able to send transactions and communicate with these public networks. For eg, Lacchain, RSK, and so on.
 
 RSKEC offers this option to enable users to add services and manage their Blockchain applications. 
 
