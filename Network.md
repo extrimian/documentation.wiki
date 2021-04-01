@@ -6,7 +6,12 @@ Your location, workspace and environment ready, the next step is to create your 
 
 ![](https://github.com/extrimian/documentation/blob/main/images/Sidebar-networks..png)
 ## What is a network?
-A network uses blockchain networks to deploy nodes. These nodes may be part of an individual or private, shared or public or a consortium network, which means private, private or public networks can be formed if appropriate and according to need.  You can access endpoints with JWT or API KEY. These nodes could be a Tesnet with:
+A network uses blockchain networks to deploy nodes. The different network these nodes may be part of are; individual or private shared or public or a consortium network. 
+* **Private network**: A private or permissioned or individual network requires permission to be able to access the network
+* **Public network**: A public or permisionless  blockchain is a network that anyone in the world can read, send transactions to and can be included in the consensus process if they are valid. 
+* **Consortium network**: A consortium network is a network in which the transaction is managed by the preselected nodes; 
+
+You can access endpoints with JWT or API KEY. These nodes could be a Tesnet with:
 
 * Bootnode
 * RPC node
