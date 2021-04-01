@@ -1,11 +1,13 @@
 
-1. [How to setup connection to a network](how-to-set-up-connection-to-a-network)
-1. [End to End Example](end-to-end-example)
-1. [How to set connection through private key](how-to-set-connection-through-private-key)
+1. [How to setup connection to a network](#how-to-set-up-connection-to-a-network)
+1. [End to End Example](#end-to-end-example)
+1. [How to set connection through private key](#how-to-set-connection-through-private-key)
 
 With the RSKEC platform, you can connect to:
 * Private or Individuals or Permissioned networks
+
 * Public or Shared or Permissionless networks
+
 * Consortium networks
 
 ## How to setup connection to a network
