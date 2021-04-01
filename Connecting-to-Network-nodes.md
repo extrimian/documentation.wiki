@@ -1,1 +1,1 @@
-Hello
+To connect to a network
