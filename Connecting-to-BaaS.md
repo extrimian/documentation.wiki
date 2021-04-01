@@ -15,7 +15,7 @@ To add a service in RSKEC first, you need to:
 
    ![](https://github.com/extrimian/documentation/blob/main/images/baas.png)
 
-1. There are an option and a list to select from: to connect to Extrimian available service and to a public node. Make a choice according to your needs.
+1. There are an option and a list to select from: to connect to a private node or a public node. Make a choice according to your needs.
 
     ![](https://github.com/extrimian/documentation/blob/main/images/newservice.png)
 
