@@ -20,13 +20,13 @@ To add a service in RSKEC first, you need to:
 
 1. Once you have selected the service that you want click on **create**
 
-Once your service is created it will be added below under BaaS.
+1. Once your service is created it will be added below under BaaS.
 
-![](https://github.com/extrimian/documentation/blob/main/images/added.png)
+    ![](https://github.com/extrimian/documentation/blob/main/images/added.png)
 
-Clicking on the service added below shows you the endpoint, type of authentication you chose and value.
+1. Clicking on the service added below shows you the endpoint, type of authentication you chose and value.
 
-![](https://github.com/extrimian/documentation/blob/main/images/info.png)
+    ![](https://github.com/extrimian/documentation/blob/main/images/info.png)
 
 With this information, you can send a transaction to a blockchain network.
 
