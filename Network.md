@@ -4,7 +4,7 @@
 
 1. [Viewing your network details](#viewing-your-network-details)
 
-Your location, workspace and environment ready, the next step is to create your network.
+Your location, workspace and environment ready, the next step is to create your **network**.
 
 ![](https://github.com/extrimian/documentation/blob/main/images/Sidebar-networks..png)
 ## What is a network?
