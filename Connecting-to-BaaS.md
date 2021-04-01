@@ -25,7 +25,7 @@ To add a service in RSKEC first, you need to:
 
     ![](https://github.com/extrimian/documentation/blob/main/images/added.png)
 
-1. Clicking on the service added below shows you the endpoint, type of authentication you chose and value.
+1. Clicking on the service added below shows you the: endpoint, type of authentication you chose and value.
 
     ![](https://github.com/extrimian/documentation/blob/main/images/info.png)
 
