@@ -48,7 +48,7 @@ Here is a workflow example on how to test your connection with a Metamask.
 
 1. For the chain ID using Besu network is 2018. Currently, RSKEC supports only BESU network. 
 
-1. **Note**: You can input any chain id number and the platform brings up the current id that matches the network.
+1. **Note**: You can input any chain ID number and the platform brings up the current id that matches the network.
 
 1. Click on save.
 
