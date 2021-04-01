@@ -1,5 +1,7 @@
 1. [What is a Location](#what-is-a-location)
+
 1. [Creating Location](#creating-location)
+
 1. [Viewing your information on the dashboard](#viewing-your-information-on-the-dashboard)
 
 
@@ -19,9 +21,13 @@ Many services can be managed via locations. The following services cover:
 
 
 1. AKS Cluster (Azure Kubernetes Service)
+
 2. Ports/ Gateways for API
+
 3. Surveillance and Monitoring
+
 4. Alarm Warning and alert
+
 5. Storage store
 
 ## Creating Location
