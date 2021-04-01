@@ -12,7 +12,7 @@ A network uses blockchain networks to deploy nodes. The different network these 
 
 * **Private network**: A private or permissioned or individual network requires permission to be able to access the network.
 
-* **Public network**: A public or permisionless blockchain is a network that anyone in the world can read, send transactions to and can be included in the consensus process if they are valid. 
+* **Public network**: A public or permissionless or shared network is a network that anyone in the world can read, send transactions to and can be included in the consensus process if they are valid. 
 
 * **Consortium network**: A consortium network is a network in which the transaction is managed by the preselected nodes.
 
