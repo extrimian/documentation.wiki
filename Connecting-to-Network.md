@@ -42,7 +42,7 @@ Here is a workflow example on how to test your connection with Metamask.
 
      ![](https://github.com/extrimian/documentation/blob/main/images/rpcmetamask.png)
 
-1. For your RPC URL: copy the endpoint and the authentication and the value which are the URL parameters: 
+1. For your RPC URL: copy the endpoint and the authentication and the value which are the URL parameters from your Network details: 
 
      `http://52.188.3.201/route/60662489b2e333002b314a58?apikey=shfbfjjkerklw2mnkwll`
 
