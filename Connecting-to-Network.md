@@ -32,7 +32,7 @@ To set up a connection to a network with the RSKEC platform you need to:
 
 ## End to end example
 
-Here is a workflow example on how to test your connection with a Metamask. 
+Here is a workflow example on how to test your connection with Metamask. 
 
 1. Once you have Metamask downloaded, click on network and select **Custom RPC**
 
