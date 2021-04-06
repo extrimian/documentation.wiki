@@ -38,7 +38,7 @@ To create a service in RSKEC first, you need to:
 
 1. Clicking on the service added below shows you the: endpoint, type of authentication you chose and value.
 
-    ![](https://github.com/extrimian/documentation/blob/main/images/info.png)
+![](https://github.com/extrimian/documentation/blob/main/images/ServiceDetail.png)
 
 With this information, you can connect and send a transaction to a blockchain network.
 
