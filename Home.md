@@ -42,7 +42,7 @@ With RSK Enterprise Cloud, no blockchain expertise is needed to get started, you
 ### Smooth Operations 
 
 * Simple infrastructure management 
-* We maintain Blockchain nodes and updates for you
+* We maintain blockchain nodes and updates for you
 * Shift resources away from platform operations
 
 ### Fuel your DApp by our unique ecosystem
@@ -62,7 +62,7 @@ Besides these, RSK Enterprise is an ideal choice for IT managers, development te
 * It provides better and faster time to market by providing +30 % cost savings
 * It provides high-quality blockchain applications without specialized resources required
 * It provides you with update of the rapid evolution of the blockchain world
-* Simplified Blockchain infrastructure deployment and Dapps development reduces by half your time to market and costs
+* Simplified blockchain infrastructure deployment and Dapps development reduces by half your time to market and costs
 * Expands market coverage by taking advantage of the knowledge from RSK and its ecosystem 
 * Adds value with less effort
 * Focus on your business as the blockchain nodes and update are maintained for you 
