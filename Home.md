@@ -16,9 +16,9 @@ RSK has a huge influence on other cryptos such as Bitcoin and Ethereum as it pos
 
 
 ## What is RSK Enterprise Cloud
-RSK Enterprise Cloud is the BaaS service for the development and execution of fully decentralized applications that supports multi-platform and multi-network blockchain. With RSK Enterprise, you can quickly monitor how the blockchain networks and applications are created, managed and implemented.
+RSK Enterprise Cloud is the BaaS service for the development and execution of fully decentralized applications that supports multi-platform and multi-network blockchain. With RSK Enterprise Cloud, you can quickly monitor how the blockchain networks and applications are created, managed and implemented.
 
-You can communicate with the shared RSK, Lacchain and Ethereum nodes (and beyond) using RSK Enterprise and immediately transmit transactions or build in minutes your very own HyperLedger Besu Networks.
+You can communicate with the shared RSK, Lacchain and Ethereum nodes (and beyond) using RSK Enterprise Cloud and immediately transmit transactions or build in minutes your very own HyperLedger Besu Networks.
 
 ## Features of RSKEC Services
 With RSK Enterprise Cloud, no blockchain expertise is needed to get started, you can deploy your blockchain environments in minutes hosted in Azure connect easily Integrate your Enterprise IT with decentralized networks. The major features of RSK Enterprise Cloud: 
