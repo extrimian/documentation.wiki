@@ -1,6 +1,7 @@
 1. [Blockchain](#)
 1. [How does Blockchain work](#)
 1. [Blockchain Overview](#)
+1. [Blockchain as a service](#)
 
 ## Blockchain
 Blockchain utilizes data encryption and voting-based technologies to enable greater control, accountability, and protection across diverse parties in complex networks. Technologies themselves can be used in many industries (medicine, financial services, utilities, and the whole data management and exchange business sectors) and are fundamentally changing innumerable transactional and data sharing structures of their own. This segment would investigate corporate blockchain usage cases and go more in-depth on permissioned Ethereum projects.
@@ -15,6 +16,13 @@ Another big advantage with a decentralized network being that it is highly fault
 Decentralized books do not rely on a central control point when it comes to governance and allow for complex permissions. Blockchain utilizes creative consensus protocols through a network of knots to verify transactions and record data in an environment that is highly likely to be irreversible instead of depending on a central authority for transactions with another consumer. And because there is no need for intermediaries, companies may save resources and costs.
 
 Collective changes by consensus guarantee the network nodes vote upon a blockchain state and provide an environment of self-auditing. Users may benefit from lightweight consensus algorithms in private blockchains that use rounds of polling and digital protective signatures. This increases the efficiency and performance of private chains and prevents the need for costly electrical use and computers. Digital signatures guarantee the security and completeness of data and are used to connect a company to digital data.
+
+## Blockchain as a service
+
+BaaS, also known as Blockchain as a service is used by companies or enterprises that build blockchain applications to manage cloud-based networks. Blockchain application has evolved from being just to handle cryptocurrency transactions to securing transactions of different kinds. BaaS is a third-party service that is new to the rapidly growing field of blockchain. It runs the back-end operations for blockchain apps like a web host. With BaaS, the adoption of blockchain is most likely to skyrocket.
+
+BaaS is adopted from the software as a service (SaaS) model and they both have the same similarity in their functions. It allows people to utilize cloud-based solutions to build, host, and operate their own blockchain apps, platforms and other related functions on the blockchain. At the same time, the cloud-based service provider keeps infrastructure agile and operational.
+
 
 ## Blockchain Overview
 1. Superbly transparent
