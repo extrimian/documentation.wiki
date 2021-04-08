@@ -15,7 +15,7 @@ Any hiring organization requires trustworthy and authentic information regarding
 1. **Healthcare Records**
 Blockchain will help provide enhanced security and better, authorized access to electronic patient records. The most important change that this technology will bring to healthcare information is complete transparency across hospitals, testing labs, and doctor’s offices. 
 
-**Cloud Storage**
+1. **Cloud Storage**
 As businesses of all types and sizes continue to outsource their storage services to cloud storage providers, blockchain will help reduce the security and data loss concerns associated with a typical public storage solution. Blockchain will also help reduce downtime on the cloud. Users with excess storage will have the option of renting out their spaces for a fee.
 
 ## Blockchain Use Cases in Specialized Practices
