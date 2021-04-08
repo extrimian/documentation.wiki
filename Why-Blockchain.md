@@ -18,7 +18,7 @@ Another big advantage with a decentralized network being that it is highly fault
 
 Decentralized books do not rely on a central control point when it comes to governance and allow for complex permissions. Blockchain utilizes creative consensus protocols through a network of knots to verify transactions and record data in an environment that is highly likely to be irreversible instead of depending on a central authority for transactions with another consumer. And because there is no need for intermediaries, companies may save resources and costs.
 
-Collective changes by consensus guarantee the network nodes vote upon a blockchain state and provide an environment of self-auditing. Users may benefit from lightweight consensus algorithms in private blockchains that use rounds of polling and digital protective signatures. This increases the efficiency and performance of private chains and prevents the need for costly electrical use and computers. Digital signatures guarantee the security and completeness of data and are used to connect a company to digital data.
+Collective changes by consensus guarantee the network nodes vote upon a blockchain state and provide an environment of self-auditing. Users may benefit from lightweight consensus algorithms in private blockchains that use rounds of polling and digital protective signatures. This increases the efficiency and performance of private chains and prevents the need for costly electrical use and computers. Digital assets guarantee the security and completeness of data and are used to connect a company to digital data.
 
 ## Blockchain as a service
 
@@ -33,5 +33,5 @@ BaaS is adopted from the software as a service (SaaS) model and they both have t
 1. It is distributed
 1. No unified control Eliminates the need for intermediaries
 1. Consensus-based (assures a delegate that unilateral data modifications cannot be made)
-1. Confidence via corporate identities and digital signatures
+1. Confidence via corporate identities and digital assets
 1. Allows asset modelling (i.e. tokenization)
