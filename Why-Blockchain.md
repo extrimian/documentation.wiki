@@ -19,9 +19,8 @@ Collective changes by consensus guarantee the network nodes vote upon a blockcha
 ## Blockchain Overview
 1. Superbly transparent
 1. Data unchangeable
-1. The brochure is distributed
+1. It is distributed
 1. No unified control Eliminates the need for intermediaries
 1. Consensus-based (assures a delegate that unilateral data modifications cannot be made)
 1. Confidence via corporate identities and digital signatures
 1. Allows asset modelling (i.e. tokenization)
-1. Finishing in seconds
