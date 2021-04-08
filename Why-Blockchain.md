@@ -4,7 +4,10 @@
 1. [Blockchain as a service](#)
 
 ## Blockchain
-Blockchain utilizes data encryption and voting-based technologies to enable greater control, accountability, and protection across diverse parties in complex networks. Technologies themselves can be used in many industries (medicine, financial services, utilities, and the whole data management and exchange business sectors) and are fundamentally changing innumerable transactional and data sharing structures of their own. This segment would investigate corporate blockchain usage cases and go more in-depth on permissioned Ethereum projects.
+Blockchain is a specific type of database.
+It differs from a typical database in the way it stores information; blockchains store data in blocks that are then chained together. 
+
+Blockchain utilizes data encryption and voting-based technologies to enable greater control, accountability, and protection across diverse parties in complex networks. These technologies themselves can be used in many industries (medicine, financial services, utilities, and the whole data management and exchange business sectors) and are fundamentally changing innumerable transactional and data sharing structures of their own. This segment would investigate corporate blockchain usage cases and go more in-depth on permissioned Ethereum projects.
 
 The blockchain is a programmatic network that allows companies to access the internet and transforms operating processes in order to boost their profitability. Blockchain has a better track record-keeping, auditing, security, and speed in the perfect business usage case.
 
