@@ -17,7 +17,7 @@
 * [Connecting to network/nodes](https://github.com/extrimian/documentation/wiki/Connecting-to-Network)
 
 ## Blockchain Essentials
-* [Why Blockchain]() 
+* [Why Blockchain](https://github.com/extrimian/documentation/wiki/Why-Blockchain) 
 * [Blockchain use cases]()
 * [Blockchain layer]()
 * [What are decentralized applications]()
