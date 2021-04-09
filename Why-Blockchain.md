@@ -1,6 +1,9 @@
 1. [Blockchain](#)
+
 1. [How does Blockchain work](#)
+
 1. [Blockchain Overview](#)
+
 1. [Blockchain as a service](#)
 
 ## Blockchain
@@ -10,6 +13,8 @@ It differs from a typical database in the way it stores information; blockchains
 Blockchain utilizes data encryption and voting-based technologies to enable greater control, accountability, and protection across diverse parties in complex networks. These technologies themselves can be used in many industries _(medicine, financial services, utilities, and the whole data management and exchange business sectors)_.
 
 Blockchain is a programmatic network that allows companies to access the internet and transforms operating processes in order to boost their profitability. Blockchain has a better track record-keeping, auditing, security, and speed in the perfect business usage case.
+
+![](https://github.com/extrimian/documentation/blob/main/images/RSK_Blockchain_4.png)
 
 ## How does Blockchain work
 There was no system for securing and validating ownership of a digital asset or verifying a transaction in a trusted, public way before the blockchain technology for the industry. The level of confidentiality and anonymity it provides is one of the most attractive facets of Blockchain for the industry. Blockchain moves trust to decentralize agreement among all network users from the central authorities, thereby enhancing confidence and protection.
