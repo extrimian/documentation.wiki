@@ -20,7 +20,7 @@ In the workflow below we provide a step-to-step guide on how to create a service
 To create a service in RSKEC first, you need to:
 
 1.  First activate your account, if not the functionality won’t work.
-1. Then set up your [location](https://github.com/extrimian/documentation/wiki/Location) and [Workspace](https://github.com/extrimian/documentation/wiki/Workspace). 
+1. Then set up your [location](https://github.com/extrimian/documentation/wiki/Location) <a href="https://github.com/extrimian/documentation/wiki/Location" target="_blank">New Tab</a> and [Workspace](https://github.com/extrimian/documentation/wiki/Workspace). 
 1. On your workspace dashboard, click on the workspace you want to add the service for. It reveals your workspace details.
 1. On the BaaS(Blockchain-as-a-Service) click on the `+` to add a new service.
 
@@ -40,7 +40,7 @@ To create a service in RSKEC first, you need to:
 
     ![](https://github.com/extrimian/documentation/blob/main/images/ServiceDetail.png)
 
-     `[endpoint]?apikey=[value]`
+                 `[endpoint]?apikey=[value]`
 
 
 With this information, you can connect and send a transaction to a blockchain network.
