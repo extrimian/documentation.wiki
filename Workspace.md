@@ -23,7 +23,7 @@ In order to create your workspace, you need to:
 
 1. Fill in the name (choose a name that is short and representative) 
 
-1. Select a location(The location is usually one that you have created)
+1. Select a location(if there are no location created, you won’t have a place to create the workspace)
 
 When you are done filling that click on the **create** button. Your workspace would be created and you can now view it on your workspace dashboard.
 
