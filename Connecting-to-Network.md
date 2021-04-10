@@ -44,7 +44,7 @@ Here is a workflow example on how to test your connection with Metamask.
 
 1. For your RPC URL: copy the endpoint, the authentication and the value which are the URL parameters from your Network details. it should be look like this:
 
- `[endpoint]?apikey=[value]`
+      `[endpoint]?apikey=[value]`
 
 1. For the chain ID using Besu network is 2018. Currently, RSKEC supports only BESU network. 
 
