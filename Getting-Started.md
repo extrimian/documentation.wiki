@@ -42,7 +42,10 @@ By Setting up and activating your account, you will be able to create and connec
 ## Setting up your account
 At this point, you have completed your purchase of the RSK Enterprise Cloud subscription on the Azure Marketplace. Once your subscription is complete you can now configure your account by clicking on the **Configure account now**.
 
+   ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image6.png)
+
 You will get redirected to the RSK Enterprise Cloud landing page where you sign in with your Microsoft account
+
  ![](https://github.com/extrimian/documentation/raw/main/images/newrsk.png)
 
 After the sign-in is complete, you will be given a form to fill to finish the linking process of your RSK Enterprise Cloud with your Azure subscription.
