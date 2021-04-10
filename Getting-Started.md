@@ -15,11 +15,11 @@ By Setting up and activating your account, you will be able to create and connec
 
        ![](https://github.com/extrimian/documentation/blob/main/images/signin.png)
 
-1.  Once you are signed in, on Azure Services click on **Marketplace** and search for RSK Enterprise Cloud.
+1.  Once you are signed in, on Azure Services click on **Marketplace** and search for **RSK Enterprise Cloud(preview)**.
 
        ![](https://github.com/extrimian/documentation/blob/main/images/azure.png)
 
-1.  On the RSK Enterprise Cloud, select a plan you want and click on **Set up and Subscribe**.
+1.  On the RSK Enterprise Cloud(preview), select a plan you want and click on **Set up and Subscribe**.
 
        ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image.png)
 
