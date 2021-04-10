@@ -37,7 +37,7 @@ Many services can be managed via locations. The following services cover:
 
 1. Fill in the required fields accordingly by `hovering` over each tooltip to know what each field should contain. : _Name, Provider, Region, Subscription, Resource Group, VM Size, Amount, Tenant ID, Client ID, Secret, Client ID AKS, Client AKS Secret_
 
-1. **Tenant ID, Client ID, Secret, Client ID AKS, Client AKS Secret** are all Microsoft Azure data that comes with your subscription data
+1. The information to fill for **Tenant ID, Client ID, Secret, Client ID AKS, Client AKS Secret** comes with your subscription data.
 
 1. Once the required information has been filled click on the **create** button. Your location is now created!
 
