@@ -19,9 +19,9 @@
 ## Blockchain Essentials
 * [Why Blockchain](https://github.com/extrimian/documentation/wiki/Why-Blockchain) 
 * [Blockchain use cases](https://github.com/extrimian/documentation/wiki/Blockchain-Use-cases)
-* [Blockchain layer]()
+* [Blockchain layer](https://github.com/extrimian/documentation/wiki/Blockchain-layer
 * [What are decentralized applications]()
-* [Public and private nodes]()
+* [Blockchain networks]()
 
 
 ## Knowledge Base
