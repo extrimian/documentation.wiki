@@ -39,7 +39,6 @@ BaaS is adopted from the software as a service (SaaS) model and they both have t
 1. Superbly transparent
 1. Data unchangeable
 1. It is distributed
-1. No unified control Eliminates the need for intermediaries
-1. Consensus-based (assures a delegate that unilateral data modifications cannot be made)
-1. Confidence via corporate identities and digital assets
+1. Consensus-based
+1. Digital assets
 1. Allows asset modelling (i.e. tokenization)
