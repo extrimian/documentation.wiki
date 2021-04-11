@@ -11,7 +11,7 @@ The application layer focuses on the creation of blockchain solutions for divers
 Smart contracts are made possible with the modelling layer. This layer provides workflows that define how the consumer interacts with the framework.
 
 ### Contract layer
-Whereas the modelling layer has to do with workflows, the contract layer has to do with the contract itself.  Since there are financial repercussions to a poorly defined or executed contract layer, great care must be utilized to ensure that the contract is issued correctly and free of potential weaknesses.  The software also needs to be verifiable, secure and reliable., the contract must be executed correctly and be free of potential weaknesses.  The software needs to be verifiable, secure, and reliable.
+While the modelling layer is linked to workflows, the contract layer is linked to the contract itself. Because an improperly specified or enforced contract layer has financial implications, considerable precaution must be taken to ensure that the contract is properly issued and without possible vulnerabilities. The program must also be verifiable, safe and accurate, the contract must be performed properly and without any possible vulnerabilities. The program must be verifiable, secure and trustworthy.
 
 ### System layer
 The system layer consists of core components that are needed to maintain the blockchain itself.  This includes such systems as the consensus protocol and associated subsystems.
