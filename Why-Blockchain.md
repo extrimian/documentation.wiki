@@ -1,12 +1,13 @@
-1. [Blockchain](#)
+1. [Blockchain](#blockchain)
 
-1. [How does Blockchain work](#)
+1. [How does Blockchain work](#how-does-blockchain-work)
 
-1. [Blockchain Overview](#)
+1. [Blockchain as a service](#blockchain-as-a-service)
 
-1. [Blockchain as a service](#)
+1. [Overview](#overview)
 
 ## Blockchain
+
 Blockchain is a specific type of database.
 It differs from a typical database in the way it stores information; blockchains store data in blocks that are then chained together. 
 
@@ -17,6 +18,7 @@ Blockchain is a programmatic network that allows companies to access the interne
 ![](https://github.com/extrimian/documentation/blob/main/images/RSK_Blockchain_4.png)
 
 ## How does Blockchain work
+
 There was no system for securing and validating ownership of a digital asset or verifying a transaction in a trusted, public way before the blockchain technology for the industry. The level of confidentiality and anonymity it provides is one of the most attractive facets of Blockchain for the industry. Blockchain moves trust to decentralize agreement among all network users from the central authorities, thereby enhancing confidence and protection.
 
 Another big advantage with a decentralized network being that it is highly fault-resistant, since a single point of failure is eliminated and the blockchain remains usable even in the case of failure of several nodes. Instead, data are encrypted, sync and distributed through a number of nodes that take part in a company network. Blockchain is a single location.
@@ -32,7 +34,8 @@ BaaS, also known as Blockchain as a service is used by companies or enterprises 
 BaaS is adopted from the software as a service (SaaS) model and they both have the same similarity in their functions. It allows people to utilize cloud-based solutions to build, host, and operate their own blockchain apps, platforms and other related functions on the blockchain. At the same time, the cloud-based service provider keeps infrastructure agile and operational.
 
 
-## Blockchain Overview
+## Overview
+
 1. Superbly transparent
 1. Data unchangeable
 1. It is distributed
