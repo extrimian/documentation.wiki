@@ -13,7 +13,7 @@ There are a variety of questions when researching blockchain for your company an
 
 **Public Network**:  Anyone can enter public chains and run without strict authentication schemes. They are using a computer-based consensus algorithm named Proof of Work (PoW), which protects the credibility of the network by historical reversals that are almost unlikely and not commercially feasible. 
 
-The networks underlie such as Bitcoin or Ether, nodes and server-pools which successfully mines blocks in public chains. However, large levels of scalability and efficiency are lacking in the public chains, and they can be costly.
+Nodes and server pools, which successfully mine blocks on the public chains, obtain the underlying currency of the network like Bitcoin or Ether. However, large levels of scalability and efficiency are lacking in the public chains, and they can be costly.
 
 **Private Network**: Private networks do not need native currency, but instead depend on powerful authentication mechanisms and rapid consensus algorithms supported by digital signature security. Companies and government agencies are attracted to proprietary, permitted chains to gain the advantages of blockchain without the pressure of public chains, like confidentiality and a decentralized digital network. 
 
