@@ -1,9 +1,13 @@
-1. [Blockchain use cases](#)
-1. [Blockchain Use Cases in Specialized Practices](#)
+1. [Blockchain use cases](#blockchain-use-cases)
+1. [Blockchain Use Cases in Specialized Practices](#blockchain-use-cases-in-specialized-practices)
 
 
 
-Blockchain offers broad and fundamental opportunities for change in virtually every industry. A new form of distributed ledger technology holds incredible promise in terms of streamlining the transaction process, offering real-time information, and lowering costs in some cases by removing middlemen. For a business to make money, they must turn their attention to previously undervalued and uncatchable markets, enhance the ability to be held accountable, and adapt/hack slow systems that are troublesome and prone to fraud.
+Blockchain offers broad and fundamental opportunities for change in virtually every industry. A new form of distributed ledger technology holds incredible promise in terms of streamlining the transaction process, offering real-time information, and lowering costs in some cases by removing middlemen.
+
+For a business to make money, they must turn their attention to previously undervalued and uncatchable markets, enhance the ability to be held accountable, and adapt/hack slow systems that are troublesome and prone to fraud.
+
+## Blockchain use cases
 
 1. **Public Records Management**
 Generally, most government agencies are responsible for holding citizen data and many types of classified information indefinitely, and the sensitive nature of this information poses a huge privacy and security risk. Blockchain technology will enhance the security of these public data repositories through digital encoding to prevent any type of data manipulation or hacking. 
