@@ -15,9 +15,9 @@ There are a variety of questions when researching blockchain for your company an
 
 The networks underlie such as Bitcoin or Ether, nodes and server-pools which successfully mines blocks in public chains. However, large levels of scalability and efficiency are lacking in the public chains, and they can be costly.
 
-**Private Network**: Private networks do not need native currency, but instead depend on powerful authentication mechanisms and rapid consensus algorithms supported by digital signature security.
+**Private Network**: Private networks do not need native currency, but instead depend on powerful authentication mechanisms and rapid consensus algorithms supported by digital signature security. Companies and government agencies are attracted to proprietary, permitted chains to gain the advantages of blockchain without the pressure of public chains, like confidentiality and a decentralized digital network. 
 
-Companies and government agencies are attracted to proprietary, permitted chains to gain the advantages of blockchain without the pressure of public chains, like confidentiality and a decentralized digital network. Private chains need additional functions for regulation, surveillance, identification schemes, smart contracts and much more but fulfil much of the specifications companies demand in today's competitive environment.
+Private chains need additional functions for regulation, surveillance, identification schemes, smart contracts and much more but fulfil much of the specifications companies demand in today's competitive environment.
 
 
 _See all of the distinctions between public and private chains in our blog and how you should combine them to improve productivity and efficiency._
