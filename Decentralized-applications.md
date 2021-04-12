@@ -18,7 +18,7 @@ From finance to business and game production, DApps have many industries they ca
 
 ## DeFi DApps
 
-Blockchain-based financial applications (dApps)are currently being applied in decentralised finance (Defi), which began with the invention of Bitcoin but has grown to include all financial operations.
+Blockchain-based financial applications (DApps)are currently being applied in decentralised finance (Defi), which began with the invention of Bitcoin but has grown to include all financial operations.
 
 Users can use DeFi DApps to:
 * Users may deposit or borrow funds from anyone by using DeFi DApps.
