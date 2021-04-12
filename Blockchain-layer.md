@@ -22,7 +22,8 @@ The data layer is the management of information stored both on the blockchain (o
 ### Network layer
 Blockchains operate over a network, a peer-to-peer network.  Peers share information about the state of the network.  Privacy and security is included in the network layer.
 
-While the technologies underlying blockchains are not new, how they are integrated to create a potentially decentralized and trustless system is.  As a result, a great deal of research and experimentation is needed to fully understand the technology and its implications.
+Having considered in your use case and DApp design the data you want to store in the shared ledger, you need an Enterprise Blockchain layer as the foundation of your business network.
 
-Hopefully, this serves as a way to start the process of organising the research and development that is needed to fully realize the potential of this revolutionary new technology.
+This shared layer is replicated many times by the members of your business network that administer nodes, and blocks are formed to maintain the state of assets
 
+The blockchain layer is central enough to the RSK Enterprise Cloud that we have a whole section of the docs dedicated to it.
