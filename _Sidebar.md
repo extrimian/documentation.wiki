@@ -21,7 +21,7 @@
 * [Blockchain use cases](https://github.com/extrimian/documentation/wiki/Blockchain-Use-cases)
 * [Blockchain layer](https://github.com/extrimian/documentation/wiki/Blockchain-layer
 * [What are decentralized applications]()
-* [Blockchain networks]()
+* [Blockchain networks](https://github.com/extrimian/documentation/wiki/Blockchain-network)
 
 
 ## Knowledge Base
