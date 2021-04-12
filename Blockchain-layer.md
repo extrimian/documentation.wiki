@@ -1,13 +1,12 @@
 
 ## Layers of blockchain technology
 
-Blockchains are currently very complex, to simplify, it is broken down into different parts making up a blockchain into technology layers. The layers making up blockchain technology include the:
+Blockchains are currently very complex, to simplify it, it is broken down into different parts making up a blockchain into technology layers. The layers making up blockchain technology include the:
 
 ### Application layer
 The application layer focuses on the creation of blockchain solutions for diverse applications and industries.
 
 ### Modelling layer
-
 Smart contracts are made possible with the modelling layer. This layer provides workflows that define how the consumer interacts with the framework.
 
 ### Contract layer
@@ -22,8 +21,6 @@ The data layer is the management of information stored both on the blockchain (o
 ### Network layer
 Blockchains operate over a network, a peer-to-peer network.  Peers share information about the state of the network.  Privacy and security is included in the network layer.
 
-Having considered in your use case and DApp design the data you want to store in the shared ledger, you need an Enterprise Blockchain layer as the foundation of your business network.
 
-This shared layer is replicated many times by the members of your business network that administer nodes, and blocks are formed to maintain the state of assets
-
-The blockchain layer is central enough to the RSK Enterprise Cloud that we have a whole section of the docs dedicated to it.
+_Considering the kind of data you'll hold in your DApp, you will require an Enterprise layer for your network._
+_The blockchain layer is central in **RSK Enterprise Cloud**. We have have written more on this on our blog_ 
