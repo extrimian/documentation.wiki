@@ -20,7 +20,7 @@
 * [Why Blockchain](https://github.com/extrimian/documentation/wiki/Why-Blockchain) 
 * [Blockchain use cases](https://github.com/extrimian/documentation/wiki/Blockchain-Use-cases)
 * [Blockchain layer](https://github.com/extrimian/documentation/wiki/Blockchain-layer)
-* [What are decentralized applications]()
+* [What are decentralized applications](https://github.com/extrimian/documentation/wiki/Decentralized-applications)
 * [Blockchain networks](https://github.com/extrimian/documentation/wiki/Blockchain-network)
 
 
