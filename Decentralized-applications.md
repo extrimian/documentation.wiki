@@ -25,4 +25,6 @@ Users can use DeFi DApps to:
 * Trade coins or collect money in a bank account without a central broker
 
 
-In new blockchain ecosystems, DApps are a very different kind of application from the traditional applications which don't have single points of failure, can't be turned off, and are not owned by a sole authority.  You can read more to understand how DApps work on our blog post.
+In new blockchain ecosystems, DApps are a very different kind of application from the traditional applications which don't have single points of failure, can't be turned off, and are not owned by a sole authority.  
+
+_You can read more to understand how DApps work on our blog post._
