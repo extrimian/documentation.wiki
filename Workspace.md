@@ -1,6 +1,6 @@
 1. [What is a Workspace?](#what-is-a-workspace)
 
-1. [Creating Workspaces](#creating-workspace)
+1. [Creating Workspaces](#creating-workspaces)
 
 1. [Viewing your information on the dashboard](#viewing-your-information-on-the-dashboard)
 
