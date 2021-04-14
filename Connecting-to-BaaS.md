@@ -45,10 +45,11 @@ To create a service in RSKEC first, you need to:
     ![](https://github.com/extrimian/documentation/blob/main/images/ServiceDetail.png)
 
 
-With this information `[endpoint]?apikey=[value]`, you can connect and send a transaction to a blockchain network. 
+     With this information `[endpoint]?apikey=[value]`, you can connect and send a transaction to a blockchain network. 
 
 
 1. For JWT, it looks like this:
 
      ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image%20(4).png)
 
+     With this information `[endpoint]?jwt=[value]`, you can connect and send a transaction to a blockchain network. 
