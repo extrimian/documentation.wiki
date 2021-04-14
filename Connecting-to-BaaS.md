@@ -40,7 +40,7 @@ To create a service in RSKEC first, you need to:
 
 1. Clicking on the service added below shows you the: **Endpoint, type of authentication you chose and Value**.
 
-1. For API, it looks like this:
+1. For **API**, it looks like this:
 
     ![](https://github.com/extrimian/documentation/blob/main/images/ServiceDetail.png)
 
@@ -48,7 +48,7 @@ To create a service in RSKEC first, you need to:
      With this information `[endpoint]?apikey=[value]`, you can connect and send a transaction to a blockchain network. 
 
 
-1. For JWT, it looks like this:
+1. For **JWT**, it looks like this:
 
      ![](https://github.com/extrimian/documentation/blob/main/images/MicrosoftTeams-image%20(4).png)
 
