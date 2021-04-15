@@ -5,7 +5,7 @@ See [here](https://extrimian.com/) for the general features RSK Enterprise Cloud
 
 This is intended to outline and convey a blockchain platform's architecture and design, allowing easy adoption with actual business applications. The autonomous and distinctive approach to blockchain implementation is often at odds with the actual need for enterprise information protection and power. This aims to shed light on the progress of the application of listed architectural blockchain elements and provides examples.
 
-## ARCHITECTURAL GOALS
+## Architectural Goals
 1. Ease of integrating the Enterprise IT with a decentralized network.
 1. Ease of acceleration  and development of shared business applications
 1. Ease of fast-tracking business value using powerful pre-integrated solutions and services from our unrivalled ecosystem.
