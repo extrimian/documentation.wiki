@@ -6,24 +6,17 @@ See [here](https://extrimian.com/) for the general features RSK Enterprise Cloud
 This is intended to outline and convey a blockchain platform's architecture and design, allowing easy adoption with actual business applications. The autonomous and distinctive approach to blockchain implementation is often at odds with the actual need for enterprise information protection and power. This aims to shed light on the progress of the application of listed architectural blockchain elements and provides examples.
 
 ## ARCHITECTURAL GOALS
-1. Ease of integration of existing systems
-2. Ease of development for traditional engineers and coders unfamiliar with
-blockchain, distributed systems, and cryptography
-3. Client server style and simple RESTful integration points for business integration
-4. Simple architecture (exible and usable for unforeseen applications)
-4/18/2019 Dragonchain | Dragonchain Architecture
-https://dragonchain.github.io/architecture 3/20
-5. Provide protection of business data by default
-6. Allow business focused control of processes
-7. Fixed length period blocks
-8. Short/fast blocks
-9. Currency agnostic blockchain (multi-currency support)
-10. No base currency
-11. Interoperability with other blockchains public and private
-12. Adoption of standards as they become available see W3C Blockchain Community
-Group blockchain standardization
-(https://github.com/w3c/blockchain/blob/master/standards.md) and Disney
-Blockchain Standardization Notes (https://dragonchain.github.io/blockchainstandardization)
+1. Ease of integrating the Enterprise IT with a decentralized network.
+1. Ease of acceleration  and development of shared business applications
+1. Ease of fast-tracking business value using powerful pre-integrated solutions and services from our unrivalled ecosystem.
+1. Providing a means to implement Govern Consortium Blockchains easily and hassle-free
+1. Provide protection of business data by default
+1. Allow business-focused control of processes
+1. Connect business enterprise to decentralized networks
+1. Multi-cloud (Public and Private).
+1. RSK solutions and protocols.
+1. Consortium Life Cycle.
+
 
 ## RSK Enterprise Cloud Architecture Overview
 
