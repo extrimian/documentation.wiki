@@ -9,11 +9,12 @@ By Setting up and activating your account, you will be able to create and connec
 
 ##  Downloading RSK Enterprise Cloud
 
-1.  The first step to making use of the RSK Enterprise Cloud is to download it from [Azure Marketplace](https://portal.azure.com/#home).
+1. The first step to downloading RSKEC is to sign in to your Azure account. You may sign up directly through [portal.azure.com](https://portal.azure.com/#home) to your Microsoft Azure account with the different sign-in options available or create an account if you don’t have one. 
 
-1.  Sign in to your Microsoft Azure account with the different sign-in options available or create an account if you don’t have one.
 
-       ![](https://github.com/extrimian/documentation/blob/main/images/signin.png)
+    ![](https://github.com/extrimian/documentation/blob/main/images/signin.png)
+
+1. To learn more on the prerequisites for owning an Azure account you can check [here](https://docs.microsoft.com/en-us/learn/modules/create-an-azure-account/)
 
 1.  Once you are signed in, on Azure Services click on **Marketplace** and search for **RSK Enterprise Cloud(preview)**.
 
