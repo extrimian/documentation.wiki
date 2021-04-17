@@ -8,11 +8,17 @@ The next step after downloading and setting up your RSKEC account is to configur
 
 To get started you will need to: 
 1. You may sign up directly through [portal.azure.com](https://portal.azure.com/#home) to your Microsoft Azure account with the different sign-in options available or create an account if you don’t have one.
+
 1. Once you are signed in, on the search bar, search for App registrations
+
 1. Next, Click `+ New Registration` 
+
 1. Enter your app Name and select **Accounts in any organizational directory (Any Azure AD directory - Multitenant)**
+
 1. Click on Register.
+
 1. Once that is done your app is now registered and you can view your **CLIENT ID** and **TENANT ID**. 
+
 1. Copy your **Application (Client) ID**  and **Directory (Tenant) ID** and store it in a place you will remember. 
  
 To get your secret ID
