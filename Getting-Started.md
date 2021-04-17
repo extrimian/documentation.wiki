@@ -17,7 +17,7 @@ By Setting up and activating your account, you will be able to create and connec
     ![](https://github.com/extrimian/documentation/blob/main/images/signin.png)
 
 
-1. To be able to access services on Azure you need to subscribe to azure if you do not have an active subscription then you select a subscription method. On the home page, there are different subscription options to select from according to your need
+1. To be able to access services on Azure you need to subscribe to Azure, if you do not have an active subscription then you select a subscription method. On the home page, there are different subscription options to select from according to your need
 
 1. To learn more on the prerequisites for owning an Azure account you can check [here](https://docs.microsoft.com/en-us/learn/modules/create-an-azure-account/)
 
