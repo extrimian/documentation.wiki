@@ -70,4 +70,4 @@ Download and execute the install package in the target Virtual Machine on your A
 * Unzip the package: tar zxvf rskec.tar.gz
 * Go to the installer directory: cd rskec-installer
 * Open the README.md file.
-Access the newly installed RSK Enterprise Cloud instance using the public IP of the Linux virtual machine.
+Access the newly installed RSK Enterprise Cloud instance using the Virtual Machine Public IP address or with the DNS name.
