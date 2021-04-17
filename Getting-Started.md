@@ -11,7 +11,7 @@ By Setting up and activating your account, you will be able to create and connec
 
 1. The first step to downloading RSKEC is to sign in to your Azure account. 
 
-You may sign up directly through [portal.azure.com](https://portal.azure.com/#home) to your Microsoft Azure account with the different sign-in options available or create an account if you don’t have one. 
+1. You may sign up directly through [portal.azure.com](https://portal.azure.com/#home) to your Microsoft Azure account with the different sign-in options available or create an account if you don’t have one. 
 
 
     ![](https://github.com/extrimian/documentation/blob/main/images/signin.png)
