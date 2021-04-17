@@ -4,9 +4,8 @@
 * [Design and Architecture of RSKEC](https://github.com/extrimian/documentation/wiki/Design-and-Architecture-of-RSK-Enterprise-Cloud)
 * [Downloading RSKEC](https://github.com/extrimian/documentation/wiki/Getting-Started)
 * [Setting up your account](https://github.com/extrimian/documentation/wiki/Getting-Started#setting-up-your-account)
-* [Configuring your account](https://github.com/extrimian/documentation/wiki/Configuring-your-account)
 * [Activating your account](https://github.com/extrimian/documentation/wiki/Activating-your-account)
-
+* [Configuring your account](https://github.com/extrimian/documentation/wiki/Configuring-your-account)
 
 ## Using RSKEC
 * [Location](https://github.com/extrimian/documentation/wiki/Location)
