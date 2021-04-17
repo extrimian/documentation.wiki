@@ -1,57 +1,50 @@
 
-1. [Configuring your account](#)
-
-The next step after downloading and setting up your RSKEC account is to configure your account to get your 
+The next step after downloading and setting up your RSKEC account is to configure your account to get your:
 
 * Client ID
 * Tenant ID
 * Secret ID
 * Subscription ID
 
+To get started you will need to: 
+1. You may sign up directly through [portal.azure.com](https://portal.azure.com/#home) to your Microsoft Azure account with the different sign-in options available or create an account if you don’t have one.
+1. Once you are signed in, on the search bar, search for App registrations
+1. Next, Click `+ New Registration` 
+1. Enter your app Name and select **Accounts in any organizational directory (Any Azure AD directory - Multitenant)**
+1. Click on Register.
+1. Once that is done your app is now registered and you can view your **CLIENT ID** and **TENANT ID**. 
+1. Copy your **Application (Client) ID**  and **Directory (Tenant) ID** and store it in a place you will remember. 
+ 
+To get your secret ID
 
-Create Azure Account
+1. On the search bar, go to your App registrations, to view the different apps you have created and click on the one you want to create a Secret ID for.
  
-Go to Azure Active Directory (searchbar)
+1. On the left, Go to **Certificate & Secrets**
  
-Go to App Registrations (left menu) 
+1. In the Client Secrets section, click on `+ Client Secret`
  
-Select + New Registration (upper menu)
-Enter App Name
-Select Accounts in any organizational directory (Any Azure AD directory - Multitenant)
-Select Register (button)
+1. Enter the description for your secret id and set the expiration time according to your need.
  
-Copy Application (Client) ID -> CLIENT ID
-Copy Directory (Tenant) ID -> TENANT ID
+1. Click on Add
+
+1. Your Secret ID is now created. Copy the secret value which is your SECRET ID and store it in a place you can remember.
+   > **Note**: (after a couple of minutes the value will be hidden and will not be accessible anymore if lost a new secret must be created)
  
-Open the recently created App
  
-Go to Certificate & Secrets (left menu)
+To get your Subscription ID
  
-In the Client Secrets section, select + Client Secret
+1. On the search bar, go to Subscriptions
+
+1. Click on your desired subscription. if you do not have any active subscription click on `+ Add`. It redirects you to a page where you can select a subscription method according to your need. 
  
-Enter Description
-Set expiration time as required
+1. Next copy your Subscription ID
  
-Select Add (button) 
+1. To add role assignment, go to Access Control (IAM)
  
-Copy the secret value -> SECRET ID
-(after a couple minutes the value will be hidden and will not be accessible anymore, if lost a new secret must be created)
+1. Click `+Add` and on the upper menu Add Role Assignment.
  
-Repeat App registration process a second time (this will be the AKS version)
+1. Next, set Role as Contributor and set assign assess to either user, group or service principal
+
+1. Then, Search the app name created previously
  
-Go to Subscriptions (serachbar)
- 
-Open the desired subscription 
- 
-Copy Subscription ID -> SUBSCRIPTION ID
- 
-Go to Access Control (IAM)
- 
-Select +Add and then Add Role Assigment (upper menu)
- 
-Set Role = Contributor
-Set Assign Access to = User, group, or service principal 
- 
-Set Select = Search the app name created previously
- 
-Select Save (button)
+1. Finally click on Save.
