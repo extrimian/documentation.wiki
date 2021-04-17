@@ -1,3 +1,14 @@
+
+1. [Configuring your account](#)
+
+The next step after downloading and setting up your RSKEC account is to configure your account to get your 
+
+* Client ID
+* Tenant ID
+* Secret ID
+* Subscription ID
+
+
 Create Azure Account
  
 Go to Azure Active Directory (searchbar)
