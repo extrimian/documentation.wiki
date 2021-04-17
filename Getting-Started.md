@@ -16,9 +16,12 @@ By Setting up and activating your account, you will be able to create and connec
 
     ![](https://github.com/extrimian/documentation/blob/main/images/signin.png)
 
+
+1. To be able to access services on Azure you need to subscribe to azure if you do not have an active subscription then you select a subscription method. On the home page, there are different subscription options to select from according to your need
+
 1. To learn more on the prerequisites for owning an Azure account you can check [here](https://docs.microsoft.com/en-us/learn/modules/create-an-azure-account/)
 
-1.  Once you are signed in, on Azure Services click on **Marketplace** and search for **RSK Enterprise Cloud(preview)**.
+1.   On Azure Services click on **Marketplace** and search for **RSK Enterprise Cloud(preview)**.
 
        ![](https://github.com/extrimian/documentation/blob/main/images/azure.png)
 
