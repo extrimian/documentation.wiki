@@ -38,6 +38,8 @@ To get started:
 
 1. On the search bar, go to your App registrations, to view the different apps you have created and click on the one you want to create a Secret ID for.
  
+   ![](https://github.com/extrimian/documentation/blob/main/images/SecretOwned.png)
+ 
 1. On the left, Go to **Certificate & Secrets**
  
 1. In the Client Secrets section, click on `+ Client Secret`
