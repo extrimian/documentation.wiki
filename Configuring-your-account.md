@@ -55,6 +55,9 @@ To get started:
     ![](https://github.com/extrimian/documentation/blob/main/images/Secretadd.png)
 
 1. Your Secret ID is now created. Copy the secret value which is your SECRET ID and store it in a place you can remember.
+
+      ![](https://github.com/extrimian/documentation/blob/main/images/SecretC.png)
+
    > **Note**: (after a couple of minutes the value will be hidden and will not be accessible anymore if lost a new secret must be created)
  
  
@@ -65,6 +68,7 @@ To get started:
 1. Click on your desired subscription. 
 
    > **Note:** if you do not have any active subscription click on `+ Add`. It redirects you to a page where you can select a subscription method according to your need. 
+
     ![](https://github.com/extrimian/documentation/blob/main/images/Subscriptionadd.png)
 
 1. Next copy your Subscription ID
