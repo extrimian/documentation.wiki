@@ -62,8 +62,11 @@ To get started:
  
 1. On the search bar, go to Subscriptions
 
-1. Click on your desired subscription. if you do not have any active subscription click on `+ Add`. It redirects you to a page where you can select a subscription method according to your need. 
- 
+1. Click on your desired subscription. 
+
+   > **Note:** if you do not have any active subscription click on `+ Add`. It redirects you to a page where you can select a subscription method according to your need. 
+    ![](https://github.com/extrimian/documentation/blob/main/images/Subscriptionadd.png)
+
 1. Next copy your Subscription ID
  
 1. To add role assignment, go to Access Control (IAM)
