@@ -41,6 +41,8 @@ To get started:
    ![](https://github.com/extrimian/documentation/blob/main/images/SecretOwned.png)
  
 1. On the left, Go to **Certificate & Secrets**
+
+   ![](https://github.com/extrimian/documentation/blob/main/images/SecretCert.png)
  
 1. In the Client Secrets section, click on `+ Client Secret`
  
