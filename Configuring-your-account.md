@@ -34,7 +34,7 @@ To get started:
 
 1. Copy your **Application (Client) ID**  and **Directory (Tenant) ID** and store it in a place you will remember. 
  
-To get your secret ID
+## Secret ID
 
 1. On the search bar, go to your App registrations, to view the different apps you have created and click on the one you want to create a Secret ID for.
  
@@ -50,7 +50,7 @@ To get your secret ID
    > **Note**: (after a couple of minutes the value will be hidden and will not be accessible anymore if lost a new secret must be created)
  
  
-To get your Subscription ID
+## Subscription ID
  
 1. On the search bar, go to Subscriptions
 
