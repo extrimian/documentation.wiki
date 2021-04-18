@@ -50,7 +50,7 @@ To get started:
  
 1. Enter the description for your secret id and set the expiration time according to your need.
  
-1. Click on Add
+1. Click on **Add**
   
     ![](https://github.com/extrimian/documentation/blob/main/images/Secretadd.png)
 
