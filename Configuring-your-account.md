@@ -45,10 +45,14 @@ To get started:
    ![](https://github.com/extrimian/documentation/blob/main/images/SecretCert.png)
  
 1. In the Client Secrets section, click on `+ Client Secret`
+
+    ![](https://github.com/extrimian/documentation/blob/main/images/Secretclient.png)
  
 1. Enter the description for your secret id and set the expiration time according to your need.
  
 1. Click on Add
+  
+    ![](https://github.com/extrimian/documentation/blob/main/images/Secretadd.png)
 
 1. Your Secret ID is now created. Copy the secret value which is your SECRET ID and store it in a place you can remember.
    > **Note**: (after a couple of minutes the value will be hidden and will not be accessible anymore if lost a new secret must be created)
