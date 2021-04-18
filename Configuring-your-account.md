@@ -1,3 +1,8 @@
+1. [Client ID and Tenant ID](#client-id-and-tenant-id)
+1. [Secret ID](#secret-id)
+1. [Subscription ID](#subscription-id)
+
+
 
 The next step after downloading and setting up your RSKEC account is to configure your account to get your:
 
@@ -9,7 +14,7 @@ The next step after downloading and setting up your RSKEC account is to configur
 
 ## Client ID and Tenant ID
 
-To get started: 
+
 1. You will need to sign up directly through [portal.azure.com](https://portal.azure.com/#home) to your Microsoft Azure account with the different sign-in options available or create an account if you don’t have one.
 
     ![](https://github.com/extrimian/documentation/blob/main/images/signin.png)
@@ -54,7 +59,7 @@ To get started:
   
     ![](https://github.com/extrimian/documentation/blob/main/images/Secretadd.png)
 
-1. Your Secret ID is now created. Copy the secret value which is your SECRET ID and store it in a place you can remember.
+1. Your Secret ID is now created. Copy the secret value which is your **SECRET ID** and store it in a place you can remember.
 
       ![](https://github.com/extrimian/documentation/blob/main/images/SecretC.png)
 
@@ -71,7 +76,7 @@ To get started:
 
     ![](https://github.com/extrimian/documentation/blob/main/images/Subscriptionadd.png)
 
-1. Next copy your Subscription ID
+1. Next copy your **Subscription ID**
  
 1. To add role assignment, go to Access Control (IAM)
  
