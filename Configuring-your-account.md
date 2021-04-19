@@ -74,12 +74,13 @@ The next step after downloading and setting up your RSKEC account is to configur
  
     ![](https://github.com/extrimian/documentation/blob/main/images/MT.png)
 
+1. Next copy your **Subscription ID**
 
    > **Note:** if you do not have any active subscription click on `+ Add`. It redirects you to a page where you can select a subscription method according to your need. 
 
     ![](https://github.com/extrimian/documentation/blob/main/images/Subscriptionadd.png)
 
-1. Next copy your **Subscription ID**
+
  
 1. To add role assignment, go to Access Control (IAM)
  
