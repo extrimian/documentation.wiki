@@ -72,7 +72,8 @@ The next step after downloading and setting up your RSKEC account is to configur
 
 1. Click on your desired subscription. 
  
-     ![](https://github.com/extrimian/documentation/blob/main/images/MT.png)
+    ![](https://github.com/extrimian/documentation/blob/main/images/MT.png)
+
 
    > **Note:** if you do not have any active subscription click on `+ Add`. It redirects you to a page where you can select a subscription method according to your need. 
 
