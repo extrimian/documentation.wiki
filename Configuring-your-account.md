@@ -99,4 +99,4 @@ The next step after downloading and setting up your RSKEC account is to configur
 1. Finally click on Save.
 
 
-      ![](https://github.com/extrimian/documentation/blob/main/images/MTs2.png)
+      ![](https://github.com/extrimian/documentation/blob/main/images/MTs.png)
