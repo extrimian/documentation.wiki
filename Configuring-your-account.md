@@ -3,7 +3,7 @@
 1. [Subscription ID](#subscription-id)
 
 
-The next step after downloading and setting up your RSKEC account is to configure your account to get your Azure Data which is used when creating [locations](https://github.com/extrimian/documentation/wiki/Location) in RSKEC:
+The next step after downloading and setting up your RSKEC account is to configure your account to get your Azure Data which is used when creating [locations](https://github.com/extrimian/documentation/wiki/Location) in RSKEC.
 
    ![](https://github.com/extrimian/documentation/blob/main/images/IDS.png)
 
@@ -12,7 +12,7 @@ The next step after downloading and setting up your RSKEC account is to configur
 * **Secret ID**: Secrets are any sequence of bytes under 10 KB like connection strings, account keys, or the passwords for private key files.
 * **Subscription ID**: Subscription ID uniquely identifies subscription to use for your Azure services.
 
-> Note: **Client ID AKS** and **Client AKS secret** are used in creating your AKS cluster in azure. This is done to provide an extra layer of security when using azure. They are the same as the Client ID and Secret ID i.e they have the same value. You can check [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-create-service-principal-portal) to read more on how this is used.
+> Note: **Client ID AKS** and **Client AKS secret** are used for creating your AKS(Azure Kubernetes Services) cluster in azure. This is done to provide an extra layer of security and configuration when using azure. The value for Client ID AKS and Secret ID AKS are the same as the Client ID and Secret ID i.e the values remain the same. You can check [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-create-service-principal-portal) to read more on how and why this is used.
 
 ![](https://github.com/extrimian/documentation/blob/main/images/AKSMT.png)
 
