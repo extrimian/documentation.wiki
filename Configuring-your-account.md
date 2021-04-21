@@ -12,7 +12,7 @@ The next step after downloading and setting up your RSKEC account is to configur
 * **Secret ID**: Secrets are any sequence of bytes under 10 KB like connection strings, account keys, or the passwords for private key files.
 * **Subscription ID**: Subscription ID uniquely identifies subscription to use for your Azure services.
 
-> Note: Client ID AKS and Client AKS secret are used to provides extra security when using azure. The IDs are gotten the same way as Client ID and Secret ID ie they have the same value.
+> Note: **Client ID AKS** and **Client AKS secret** are used to provides extra security when using azure. The IDs are gotten the same way as Client ID and Secret ID ie they have the same value.
 ![](https://github.com/extrimian/documentation/blob/main/images/AKSMT.png)
 
 
