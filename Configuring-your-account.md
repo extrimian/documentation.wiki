@@ -7,10 +7,10 @@ The next step after downloading and setting up your RSKEC account is to configur
 
    ![](https://github.com/extrimian/documentation/blob/main/images/IDS.png)
 
-* Client ID: Client ID is the ID of the specific application you have created in Azure Active Directory, you will likely have many applications for different purposes.
-* Tenant ID: Tenant ID identifies which Azure instance the application sits under, so Azure knows where to look when you request things using that client ID.
-* Secret ID: Secrets are any sequence of bytes under 10 KB like connection strings, account keys, or the passwords for PFX (private key files).
-* Subscription ID: Subscription ID uniquely identifies subscription to use for your Azure services.
+* **Client ID**: Client ID is the ID of the specific application you have created in Azure Active Directory, you will likely have many applications for different purposes.
+* **Tenant ID**: Tenant ID identifies which Azure instance the application sits under, so Azure knows where to look when you request things using that client ID.
+* **Secret ID**: Secrets are any sequence of bytes under 10 KB like connection strings, account keys, or the passwords for private key files.
+* **Subscription ID**: Subscription ID uniquely identifies subscription to use for your Azure services.
 
 
 
