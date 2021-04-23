@@ -28,3 +28,6 @@
 ## Knowledge Base
 * [Troubleshooting]()
 * [Faqs]()
+
+## Release Note
+* [Release Version]()
