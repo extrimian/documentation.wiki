@@ -30,5 +30,5 @@
 * [Faqs]()
 
 ## Release Note
-* [Release Version]()
+* [Release Version](https://github.com/extrimian/documentation/wiki/Release-Versions)
 * [Maintenance](https://github.com/extrimian/documentation/wiki/Maintenance)
