@@ -1,5 +1,3 @@
-## Maintenace
-
 ## Stay in control and up to date
 
 RSKEC puts you in control of when you apply upgrades to your Blockchain runtime, as well as the full-stack RSKEC and 3rd Party services in your environments.
@@ -16,7 +14,7 @@ For this reason, we schedule baseline upgrades to move everybody forwards to a u
 
 When you initiate an upgrade via the console, or via API, we update each node and service in the environment automatically.
 
-For the blockchain nodes we do this one-by-one, restarting each node in turn to avoid downtime of the network overall.
+For the blockchain nodes, we do this one-by-one, restarting each node in turn to avoid downtime of the network overall.
 
 The upgrade restart is similar to our standard high-availability failover capabilities and takes approximately 2 minutes per node or service.
 
