@@ -32,7 +32,10 @@ Using RSKEC you can directly create workspaces, choose [_*location_](#reference)
 
 ## Technologies used in RSK Enterprise Cloud
 
-   Besu, Lacchian Besu,RSK, Ethereum (high manual)
+* [Lacchain Besu](https://www.lacchain.net/)
+* [Besu](https://www.hyperledger.org/use/besu)
+* RSK
+* Ethereum (high manual)
 
 ## Vault: 
 
@@ -58,4 +61,4 @@ RSK Enterprise Cloud current implementation plan of our infrastructure :
 
 
 ## Reference
-_*locations: this is the home region where the Genova AKS cluster is deployed. EJ Azure: West US 2, Azure: France Central, AWS: us-east-2, AWS: eu-central-1. it lists the available ones or the option to request a special one, at another cost....),_
+_* **locations**: this is the home region where the Genova AKS cluster is deployed. EJ Azure: West US 2, Azure: France Central, AWS: us-east-2, AWS: eu-central-1. it lists the available ones or the option to request a special one, at another cost....),_
