@@ -15,7 +15,7 @@ The first version of Rsk Enterprise has the following features:
 * Terraform: v1.0.0
 * Hyperledger Besu:
   * Besu: v1.0.0
-  * Orion: v21.1.0
+  * Orion: v1.1.0
   * Helmchart:v1.0.0
   * Grafana: v1.0.0
   * Prometheus: v1.0.0
