@@ -27,7 +27,7 @@ Users of RSKEC are prompted to log in with Microsoft and sign up which is implem
 * Get url/apikey/connection data etc
 * View usage/consumption statistics/metrics
 
-Using RSKEC you can directly create workspaces, choose [[location|locations]], create an environment that allows you to build and evaluate networks in diverse settings before placing them in a productive state and networks that enable you to connect to nodes.
+Using RSKEC you can directly create workspaces, choose [_*location_](#reference), create an environment that allows you to build and evaluate networks in diverse settings before placing them in a productive state and networks that enable you to connect to nodes.
   
 
 ## Technologies used in RSK Enterprise Cloud
@@ -54,4 +54,8 @@ RSK Enterprise Cloud current implementation plan of our infrastructure :
 
 
 
+
+
+
+## Reference
 _*locations: this is the home region where the Genova AKS cluster is deployed. EJ Azure: West US 2, Azure: France Central, AWS: us-east-2, AWS: eu-central-1. it lists the available ones or the option to request a special one, at another cost....),_
