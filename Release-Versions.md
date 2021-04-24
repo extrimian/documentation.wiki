@@ -20,5 +20,6 @@ The first version of Rsk Enterprise has the following features:
 * Corda: OS v4.4 + dependency updates to H2 and Netty
 * Private Stack Network Bridge: v2.0.1
 * Fixes:
-   *Connect to shared nodes of network such as RSK, Lacchain and Ethereum (more coming soon in new releases) via API
-    *Deploy your Blockchain Infrastructure within minutes hosted in Azure
+
+        *Connect to shared nodes of network such as RSK, Lacchain and Ethereum (more coming soon in new releases) via API
+        *Deploy your Blockchain Infrastructure within minutes hosted in Azure
