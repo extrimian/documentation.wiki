@@ -1,10 +1,10 @@
 ## Stay in control and up to date
 
-RSKEC puts you in control of when you apply upgrades to your Blockchain runtime, as well as the full-stack RSKEC and 3rd Party services in your environments.
+RSKEC puts you in control of when you apply upgrades to your Blockchain runtime, as well as 3rd Party services in your environments.
 
 We test and bundle a collection of versions into a **release**.
 
-We periodically send new updates. You are still able to update to the new version. We use a chain-wide rolling update to reduce downtime where necessary. Stage your upgrades through your RSKEC environments (such as if you have Dev, Staging etc.)
+We periodically send new updates. You are still able to update to the new version. We use a chain-wide rolling update to reduce downtime where necessary. 
 
 We do require you to stay current on maintenance to ensure we fully test migration combinations, ensure we are able to roll out key infrastructure changes. 
 
