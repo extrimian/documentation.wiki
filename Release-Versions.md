@@ -14,17 +14,17 @@ The first version of Rsk Enterprise has the following features:
 * Verona: V1.1.0
 * Terraform: v1.0.0
 * Hyperledger Besu:
-* Besu: v1.0.0
-* Orion: v21.1.0
-* Helmchart:v1.0.0
-* Grafana: v1.0.0
-* Prometheus: v1.0.0
+  * Besu: v1.0.0
+  * Orion: v21.1.0
+  * Helmchart:v1.0.0
+  * Grafana: v1.0.0
+  * Prometheus: v1.0.0
 * Network
-* RSK Tesnet
-* RSK Mainnet
-* Lacchain
-* Rinkeby
-* Ethereum
+  * RSK Tesnet
+  * RSK Mainnet
+  * Lacchain
+  * Rinkeby
+  * Ethereum
 * Features:
-* Connect to shared nodes of network such as RSK, Lacchain and Ethereum (more coming soon in new releases) via API
-* Deploy your Blockchain Infrastructure within minutes hosted in Azure
+  * Connect to shared nodes of network such as RSK, Lacchain and Ethereum (more coming soon in new releases) via API
+  * Deploy your Blockchain Infrastructure within minutes hosted in Azure
