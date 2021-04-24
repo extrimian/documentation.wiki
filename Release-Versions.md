@@ -8,18 +8,23 @@ RSK Enterprise is improving as we work to squash bugs and release new features. 
 The first version of Rsk Enterprise has the following features: 
 
 
-* Version 1.0.43
+* Version 1.0.0
 * Release Date: April 18th 2021
-* Quorum:
-* Quorum: v21.4.0 (inc. Geth/v1.9.20) + 128KB tx size limit
-* Tessera: 21.1.0
-* Geth: v1.9.25
+* Genova: v1.0.0 
+* Verona: V1.1.0
+* Terraform: v1.0.0
 * Hyperledger Besu:
-* Besu: v21.1.2
+* Besu: v1.0.0
 * Orion: v21.1.0
-* Corda: OS v4.4 + dependency updates to H2 and Netty
-* Private Stack Network Bridge: v2.0.1
-* Fixes:
-
-        *Connect to shared nodes of network such as RSK, Lacchain and Ethereum (more coming soon in new releases) via API
-        *Deploy your Blockchain Infrastructure within minutes hosted in Azure
+* Helmchart:v1.0.0
+* Grafana: v1.0.0
+* Prometheus: v1.0.0
+* Network
+* RSK Tesnet
+* RSK Mainnet
+* Lacchain
+* Rinkeby
+* Ethereum
+* Features:
+* Connect to shared nodes of network such as RSK, Lacchain and Ethereum (more coming soon in new releases) via API
+* Deploy your Blockchain Infrastructure within minutes hosted in Azure
