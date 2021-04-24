@@ -20,4 +20,4 @@ The upgrade restart is similar to our standard high-availability failover capabi
 
 ## Release notes
 
-We publish release notes for every release version, so you can see the version updates, as well as a list of any issues fixed as part of the maintenance
+We publish release notes for every [release-version](https://github.com/extrimian/documentation/wiki/Release-Versions), so you can see the version updates, as well as a list of any issues fixed as part of the maintenance
