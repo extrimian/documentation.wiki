@@ -8,15 +8,15 @@ We periodically send new updates. You are still able to update to the new versio
 
 We do require you to stay current on maintenance to ensure we fully test migration combinations, as we look forward to implementing key infrastructure changes. 
 
-For this reason, we schedule baseline upgrades to move everybody forwards to a uniform baseline. Customers who have not applied maintenance recently will be upgraded automatically to the new baseline after a notification period of at least one month via our status page and notifications in the UI.
+For this reason, we schedule baseline upgrades to move everybody forwards to a uniform baseline. Customers will be notified via email and in our application UI for new updates.
 
 ## Rolling upgrades
 
-When you initiate an upgrade via the console, or via API, we update each node and service in the environment automatically.
+When you initiate an upgrade, we update each node and service in the environment automatically.
 
 For the blockchain nodes, we do this one-by-one, restarting each node in turn to avoid downtime of the network overall.
 
-The upgrade restart is similar to our standard high-availability failover capabilities and takes approximately 2 minutes per node or service.
+The upgrade restart is similar to our standard high-availability failover capabilities and takes approximately some minutes per node or service.
 
 ## Release notes
 
