@@ -1,6 +1,6 @@
 ## Release Notes
 
-RSK Enterprise is improving as we work to squash bugs and release new features. Here’s an account of the improvements you’ll find in the latest releases. Learn more about RSKEC rolling upgrades
+RSK Enterprise is improving as we work to squash bugs and release new features. Here’s an account of the improvements you’ll find in the latest releases. Learn more about RSKEC rolling [updates](https://github.com/extrimian/documentation/wiki/Maintenance)
 
 
 ## Current Version: V1(Beta release)
