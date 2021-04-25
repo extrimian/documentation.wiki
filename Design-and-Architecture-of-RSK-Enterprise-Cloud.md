@@ -40,9 +40,8 @@ Using RSKEC you can directly create workspaces, choose [_*location_](#reference)
 ## Vault: 
 
 We have a built-in system that secures, store and tightly control access to tokens, passwords, certificates, encryption keys for protecting secrets and other sensitive data. We manage the accounts of the different networks and then pass them to the client? Meta transactions
-   * Tesnet
-   * Mainnets 
-
+   * Testnet: A Testnet (Test Network) is an experimental network where developers can test, create, or modify functionalities and monitor the blockchain network performance.
+   * Mainnets: A mainnet (Main Network) is the final, most stable, and fully functional version of the blockchain.
 
 ## Diagram
 
