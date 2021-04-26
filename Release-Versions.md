@@ -26,5 +26,9 @@ The first version of Rsk Enterprise has the following features:
   * Rinkeby
   * Ethereum
 * Features:
-  * Connect to shared nodes of network such as RSK, Lacchain and Ethereum (more coming soon in new releases) via API
-  * Deploy your Blockchain Infrastructure within minutes hosted in Azure
+  * Locations supported by AKS Clusters. 
+  * Workspaces and Environment creation for components organization. 
+  * Deployment of BESU Networks
+  * BAAS (currently supported networks)
+  * Communication through Kong API Gateway. 
+  * Extrimian DNS endpoint. 
