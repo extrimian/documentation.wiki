@@ -35,7 +35,7 @@ Users of RSKEC are prompted to log in with Microsoft and sign up which is implem
 * Get URL or API key connection  etc
 * View usage/consumption statistics or metrics
 
-Using RSKEC you can directly create workspaces, choose [_*location_](#reference), create an environment that allows you to build and evaluate networks in diverse settings before placing them in a productive state and networks that enable you to connect to nodes.
+Using RSKEC you can directly create locations(which are supported by AKS clusters), create workspaces and environment that allows you to build and evaluate networks in diverse settings before placing them in a productive state and networks that enable you to connect to different nodes.
   
 
 ## Technologies used in RSK Enterprise Cloud
