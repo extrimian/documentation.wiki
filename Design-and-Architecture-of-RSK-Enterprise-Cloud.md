@@ -24,8 +24,8 @@ RSK Enterprise is implemented using a modular architecture meant to be run as a 
 
 Users of RSKEC are prompted to log in with Microsoft and sign up which is implemented using _Genova_. This platform provides a means for a user 
 * To connect to public and private nodes
-* Get url/apikey/connection data etc
-* View usage/consumption statistics/metrics
+* Get URL or API key connection  etc
+* View usage/consumption statistics or metrics
 
 Using RSKEC you can directly create workspaces, choose [_*location_](#reference), create an environment that allows you to build and evaluate networks in diverse settings before placing them in a productive state and networks that enable you to connect to nodes.
   
