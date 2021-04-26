@@ -14,7 +14,7 @@ The next step after downloading and setting up your RSKEC account is to configur
 
 > Note: **Client ID AKS** and **Client AKS secret** are used for creating your AKS(Azure Kubernetes Services) cluster in azure. This is done to provide an extra layer of security and configuration when using azure. The value for Client ID AKS and Secret ID AKS are the same as the Client ID and Secret ID i.e the values remain the same. You can check [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-create-service-principal-portal) to read more on how and why this is used.
 
-![](https://github.com/extrimian/documentation/blob/main/images/AKSMT.png)
+
 
 
 ## Client ID and Tenant ID
