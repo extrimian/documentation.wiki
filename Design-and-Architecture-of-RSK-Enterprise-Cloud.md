@@ -57,15 +57,3 @@ RSK Enterprise Cloud current implementation plan of our infrastructure :
 
 ![](https://github.com/extrimian/documentation/blob/main/images/RSKEC%20-%20SaaS%20(7).png)
 
-
-
-
-
-
-
-
-
-
-
-## Reference
-_* **locations**: this is the home region where the Genova AKS cluster is deployed. EJ Azure: West US 2, Azure: France Central, AWS: us-east-2, AWS: eu-central-1. it lists the available ones or the option to request a special one, at another cost....),_
