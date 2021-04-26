@@ -1,4 +1,9 @@
 1. [RSK Enterprise Cloud Architecture](#RSK-Enterprise-Cloud-Architecture)
+1. [Architectural Goals](#Architectural-Goals)
+1. [RSK Enterprise Cloud Architecture Overview](#RSK-Enterprise-Cloud-Architecture-Overview)
+1. [Technologies used in RSK Enterprise Cloud](#Technologies-used-in-RSK-Enterprise-Cloud)
+1. [Vault](#Vault)
+1. [Diagram](#diagram)
 
 
 See [here](https://extrimian.com/) for the general features RSK Enterprise Cloud has to offer.
@@ -40,7 +45,7 @@ Using RSKEC you can directly create workspaces, choose [_*location_](#reference)
 * [RSK](https://www.rsk.co/)
 * [Ethereum (high manual)](https://ethereum.org/en/)
 
-## Vault: 
+## Vault
 
 We have a built-in system that secures, store and tightly control access to tokens, passwords, certificates, encryption keys for protecting secrets and other sensitive data. We manage the accounts of the different networks and then pass them to the client. For meta transactions we use: 
    * Testnet: A Testnet (Test Network) is an experimental network where developers can test, create, or modify functionalities and monitor the blockchain network performance.
