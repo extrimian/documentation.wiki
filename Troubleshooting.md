@@ -17,7 +17,7 @@ You do not need to purchase any Ether, token or cryptocurrency to run environmen
 
 ## How do I connect with MetaMask?
 
-See Metamask in our connecting to network/nodes ](https://github.com/extrimian/documentation/wiki/Connecting-to-Network#end-to-end-example) section.
+See Metamask in our [connecting to network/nodes](https://github.com/extrimian/documentation/wiki/Connecting-to-Network#end-to-end-example) section.
 
 ### Why is my network paused?
 
