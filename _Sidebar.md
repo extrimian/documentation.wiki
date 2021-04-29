@@ -26,7 +26,7 @@
 
 
 ## Knowledge Base
-* [Troubleshooting]()
+* [Troubleshooting](https://github.com/extrimian/documentation/wiki/Troubleshooting)
 * [Faqs]()
 
 ## Release Note
