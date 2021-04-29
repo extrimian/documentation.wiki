@@ -15,6 +15,9 @@ RSKEC provides the ability to create and manage permissioned and permissionless 
 
 You do not need to purchase any Ether, token or cryptocurrency to run environments and connect to Networks in RSKEC.
 
+## How do I connect with MetaMask?
+
+See Metamask in our connecting to network/nodes ](https://github.com/extrimian/documentation/wiki/Connecting-to-Network#end-to-end-example) section.
 
 ### Why is my network paused?
 
