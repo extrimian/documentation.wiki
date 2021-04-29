@@ -19,8 +19,19 @@ You do not need to purchase any Ether, token or cryptocurrency to run environmen
 
 See Metamask in our [connecting to network/nodes](https://github.com/extrimian/documentation/wiki/Connecting-to-Network#end-to-end-example) section.
 
+## What types of blockchains are supported
+
+There are three main types of blockchain: public, private, and consortium.
+
+* **Public blockchain**: is completely decentralized, with no single authority on the network. All transactions on the chain are visible by any node on the network.
+* **Private blockchain**: is the property of an individual, and nodes require permission to access the network.
+* **Consortium blockchain **: is a private blockchain with distributed authority acting in the best interests of the network.
+
 ### Why is my network paused?
 
 ### What method is used to protect data privacy
 
+To protect notary data privacy, data is encrypted and only authorized users can decrypt data. we use several Azure capabilities to keep your data secure and available. Data is secured using isolation, encryption, and authentication. The decentralized and immutable characteristics of blockchain make it very secure.
+
 ### Are public and private keys legally organised?
+Yes they are 
