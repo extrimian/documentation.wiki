@@ -11,8 +11,10 @@ RSKEC currently support running Ethereum nodes for both private and public chain
 RSKEC provides the ability to create and manage permissioned and permissionless blockchain these type of blockchains used by business, government and other institutions for decentralized business networks. Our public solutions offer a lot of features but if you want privacy for an enterprise-grade integration then our private solutions are readily available for that. Our private blockchains are separate from any public blockchains. As a result, tokens or other types of digital assets launched in RSKEC blockchain networks are not going to be part of the ecosystems based on public blockchains. 
 
 
-If you need to provision blockchain nodes to tap into a public Ethereum blockchain, consider using a service such as Infura.
 ### Do I need to purchase cryptocurrency to connect to networks?
+
+You do not need to purchase any Ether, token or cryptocurrency to run environments and connect to Networks in RSKEC.
+
 
 ### Why is my network paused?
 
