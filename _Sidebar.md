@@ -27,7 +27,7 @@
 
 ## Knowledge Base
 * [Faqs](https://github.com/extrimian/documentation/wiki/FAQs)
-* [Troubleshooting]()
+* [Troubleshooting](https://github.com/extrimian/documentation/wiki/Design-and-Architecture-of-RSK-Enterprise-Cloud)
 
 ## Release Note
 * [Release Version](https://github.com/extrimian/documentation/wiki/Release-Versions)
