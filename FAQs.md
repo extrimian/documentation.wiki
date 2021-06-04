@@ -14,20 +14,17 @@ We are constantly working on incorporating more shared nodes and there will be m
 
 Yes. At the moment, RSKEC allows you to deploy a private Besu network. 
 
-## Does RSKEC support nodes in private Ethereum chains?
-
-RSKEC currently support running Ethereum nodes for both private and public chains, such as mainnet or a testnet like Rinkeby, Kovan etc.
-RSKEC provides the ability to create and manage permissioned and permissionless blockchain these type of blockchains used by business, government and other institutions for decentralized business networks. 
-
-Our public solutions offer a lot of features but if you want privacy for an enterprise-grade integration then our private solutions are readily available for that. Our private blockchains are separate from any public blockchains. As a result, tokens or other types of digital assets launched in RSKEC blockchain networks are not going to be part of the ecosystems based on public blockchains. 
-
 ## Do I need to purchase cryptocurrency to connect to networks?
 
 You do not need to purchase any cryptocurrency to run environments and connect to networks in RSKEC. However, if you want to send transactions to a share node hosted in RSKEC, you might need to have a wallet funded with gas for the network you wish to use.
 
-# How do I connect with MetaMask?
+## Does RSKEC support the deployment of a node in a public network?
 
-See Metamask in our [connecting to network/nodes](https://github.com/extrimian/documentation/wiki/Connecting-to-Network#end-to-end-example) section.
+At the moment, RSKEC only allows to connect to shared nodes of the supported public networks. However, it is in our roadmap and soon RSKEC will support the automatic deployment of nodes of public networks.
+
+# How do I connect to a shared node?
+
+See in our [connecting to network/nodes](https://github.com/extrimian/documentation/wiki/Connecting-to-Network#end-to-end-example) section.
 
 
 ### What method is used to protect data privacy?
