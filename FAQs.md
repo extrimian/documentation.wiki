@@ -25,3 +25,9 @@ At the moment, RSKEC only allows to connect to shared nodes of the supported pub
 ## How do I connect to a shared node?
 
 See in our [connecting to network/nodes](https://github.com/extrimian/documentation/wiki/Connecting-to-Network#end-to-end-example) section.
+
+# Vault
+
+# Identity Wallet
+
+# Future Features
