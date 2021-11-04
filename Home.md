@@ -1,6 +1,6 @@
 ## Welcome to the RSK Enterprise documentation!
 
-![](https://github.com/extrimian/documentation/blob/main/images/home.png)
+![](https://github.com/extrimian/documentation/blob/main/images/rske.png)
 
 1. [What is RSK Enterprise?](#what-is-rsk-enterprise-cloud)
 1. [Features of RSK Enterprise services](#features-of-rskec-services)
